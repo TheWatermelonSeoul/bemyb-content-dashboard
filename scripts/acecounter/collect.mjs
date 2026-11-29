@@ -15,6 +15,9 @@ import { chromium } from "playwright";
 import fs from "node:fs";
 import path from "node:path";
 
+// 멈추면 20분 뒤 스스로 종료 (자동 갱신 전체가 멈추지 않게)
+if (process.argv[2] === "collect") setTimeout(() => { console.error("시간 초과로 종료합니다."); process.exit(3); }, 20 * 60 * 1000).unref();
+
 const ROOT = process.cwd();
 const STATE = path.join(ROOT, ".secrets", "acecounter-state.json");
 const OUT = path.join(ROOT, "data", "acecounter");

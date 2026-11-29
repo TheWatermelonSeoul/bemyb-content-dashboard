@@ -28,6 +28,10 @@ async function launch(headless) {
   }
 }
 
+// 어떤 이유로든 멈추면 10분 뒤 스스로 종료 (자동 갱신 전체가 멈추지 않게)
+if (process.argv[2] === "collect") setTimeout(() => { console.error("시간 초과로 종료합니다."); process.exit(3); }, 10 * 60 * 1000).unref();
+const closeQuietly = (b) => Promise.race([b.close().catch(() => {}), sleep(5000)]);
+
 const kstToday = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 
 async function readRows(page) {
@@ -80,16 +84,30 @@ if (mode === "login") {
     console.error("로그인 세션이 없습니다. 먼저 `npm run imweb:login` 을 실행하세요.");
     process.exit(1);
   }
-  const browser = await launch(true);
-  const ctx = await browser.newContext({ storageState: STATE });
-  const page = await ctx.newPage();
+  let browser = await launch(true);
+  let page = await (await browser.newContext({ storageState: STATE })).newPage();
+  // 페이지 하나를 읽다가 브라우저가 닫히는 등 오류가 나면 브라우저를 새로 띄워 최대 3번 다시 시도
+  async function readPage(p) {
+    for (let attempt = 1; ; attempt++) {
+      try {
+        await page.goto(listUrl(p), { timeout: 60000 });
+        if (!page.url().includes("/admin/contents/post/list")) throw new Error("SESSION_EXPIRED");
+        return await readRows(page);
+      } catch (e) {
+        if ((e instanceof Error && e.message === "SESSION_EXPIRED") || attempt >= 3) throw e;
+        console.log(`  ${p}페이지 다시 시도 (${attempt}/2)`);
+        await closeQuietly(browser);
+        browser = await launch(true);
+        page = await (await browser.newContext({ storageState: STATE })).newPage();
+        await sleep(3000);
+      }
+    }
+  }
   const all = [];
   let prevFirst = "";
   try {
     for (let p = 1; p <= 50; p++) {
-      await page.goto(listUrl(p));
-      if (!page.url().includes("/admin/contents/post/list")) throw new Error("SESSION_EXPIRED");
-      const rows = await readRows(page);
+      const rows = await readPage(p);
       const key = rows[0] ? `${rows[0].code}|${rows[0].title}` : "";
       if (!rows.length || key === prevFirst) break;
       prevFirst = key;
@@ -101,10 +119,10 @@ if (mode === "login") {
   } catch (e) {
     const msg = e instanceof Error ? e.message : String(e);
     console.error(msg === "SESSION_EXPIRED" ? "로그인 세션이 만료됐습니다. `npm run imweb:login` 을 다시 실행하세요." : `수집 오류: ${msg}`);
-    await browser.close();
+    await closeQuietly(browser);
     process.exit(2);
   }
-  await browser.close();
+  await closeQuietly(browser);
 
   const today = kstToday();
   fs.mkdirSync(path.join(OUT, "snapshots"), { recursive: true });

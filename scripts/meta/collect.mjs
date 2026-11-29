@@ -12,6 +12,9 @@
 import fs from "node:fs";
 import path from "node:path";
 
+// 멈추면 15분 뒤 스스로 종료 (자동 갱신 전체가 멈추지 않게)
+setTimeout(() => { console.error("시간 초과로 종료합니다."); process.exit(3); }, 15 * 60 * 1000).unref();
+
 const version = process.env.META_GRAPH_API_VERSION?.trim();
 const token = process.env.META_ACCESS_TOKEN?.trim();
 if (!version || !token) {

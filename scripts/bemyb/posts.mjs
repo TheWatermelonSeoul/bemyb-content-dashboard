@@ -7,6 +7,9 @@
 import fs from "node:fs";
 import path from "node:path";
 
+// 멈추면 10분 뒤 스스로 종료 (자동 갱신 전체가 멈추지 않게)
+setTimeout(() => { console.error("시간 초과로 종료합니다."); process.exit(3); }, 10 * 60 * 1000).unref();
+
 const BASE = "https://bemyb.kr";
 const BOARDS = ["/contents"]; // 콘텐츠 게시판 (마이비레터·이달의브랜드·인터뷰 등)
 const OUT = path.join(process.cwd(), "data", "bemyb", "posts.json");
