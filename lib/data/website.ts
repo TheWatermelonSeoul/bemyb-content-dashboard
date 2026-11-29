@@ -53,10 +53,24 @@ export type HistoryLetter = {
   imwebNow: number | null;
 };
 
-export type ContentPost = { idx: string; title: string; type: LetterType | "기타"; imwebNow: number | null };
+export type ContentPost = {
+  idx: string;
+  title: string;
+  type: LetterType | "기타";
+  /** 아임웹 최신 스냅샷의 누적 조회수 (게시 이후 전체) */
+  imwebNow: number | null;
+  /** 에이스카운터 게시물 페이지뷰 전체 합 (집계 시작 이후) */
+  aceTotal: number;
+  /** 게시일이 에이스카운터 게시물 집계 시작 이후라 aceTotal이 게시 후 전체를 담는지 */
+  aceComplete: boolean;
+  /** 아임웹 게시일 */
+  postedAt: string | null;
+};
 
 export type WebsiteBundle = {
   lastDate: string;
+  /** 아임웹 조회수 스냅샷 날짜 */
+  imwebAsOf: string | null;
   firstDate: string;
   collectedAt: string | null;
   days: DayRow[];
@@ -150,7 +164,7 @@ export function loadWebsiteBundle(): WebsiteBundle | null {
     }
     const top = (m: Map<string, number>, n: number) =>
       [...m.entries()].filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1]).slice(0, n) as [string, number][];
-    detail[date] = { sources: top(src, 12), domains: top(dom, 25), posts: top(pst, 60) };
+    detail[date] = { sources: top(src, 12), domains: top(dom, 25), posts: top(pst, 1000) };
     for (const [idx, v] of pst) (postDaily[idx] ||= {})[date] = v;
   }
 
@@ -195,7 +209,11 @@ export function loadWebsiteBundle(): WebsiteBundle | null {
   const posts: Record<string, ContentPost> = {};
   for (const idx of Object.keys(postDaily)) {
     const title = postsRaw[idx]?.title ?? `게시물 ${idx}`;
-    posts[idx] = { idx, title, type: letterType(title) ?? "기타", imwebNow: findImweb(title)?.views ?? null };
+    const im = findImweb(title);
+    const aceTotal = Object.values(postDaily[idx]).reduce((a, v) => a + v, 0);
+    const postedAt = im?.date ?? null;
+    const aceComplete = postedAt ? postedAt >= ACE_POST_START : (postsRaw[idx]?.firstSeen ?? "") > ACE_POST_START;
+    posts[idx] = { idx, title, type: letterType(title) ?? "기타", imwebNow: im?.views ?? null, aceTotal, aceComplete, postedAt };
   }
 
   // 이전 기록 (성과 시트)
@@ -288,6 +306,7 @@ export function loadWebsiteBundle(): WebsiteBundle | null {
   return {
     firstDate: allDates[0],
     lastDate: allDates[allDates.length - 1],
+    imwebAsOf: latestSnap?.date ?? null,
     collectedAt: logs.length ? logs[logs.length - 1].finishedAt ?? null : null,
     days,
     detail,

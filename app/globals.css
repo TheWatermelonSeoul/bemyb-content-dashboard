@@ -129,3 +129,8 @@ td.strong { font-weight: 700; }
 .split-bar { height: 8px; border-radius: 4px; background: #9cc3ef; overflow: hidden; }
 .split-bar i { display: block; height: 100%; background: var(--series-1); }
 table.letters tr.avg td:nth-child(n+2) { text-align: right; }
+
+.partial{display:block;font-size:10px;font-weight:500;color:var(--muted,#999);line-height:1.2}
+table.posts td:nth-child(n+3),table.posts th:nth-child(n+3){text-align:right;white-space:nowrap;padding-left:8px}
+table.posts td.title{min-width:150px}
+table.posts th{font-size:12px;line-height:1.35}

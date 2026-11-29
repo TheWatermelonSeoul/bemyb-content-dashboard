@@ -419,12 +419,20 @@ export default function WebsiteDashboard({ b }: { b: WebsiteBundle }) {
         <section className="card">
           <h2>많이 본 콘텐츠</h2>
           <p className="sub">
-            {postDays.length ? `${postFrom.replace(/-/g, ".")} ~ ${period.end.replace(/-/g, ".")} · ` : ""}게시물 페이지뷰(에이스카운터) · 게시물 구분 집계는 {md(ACE_POST_START)}부터
+            {postDays.length ? `${postFrom.replace(/-/g, ".")} ~ ${period.end.replace(/-/g, ".")} · ` : ""}게시물 페이지뷰(에이스카운터) · 발행 후 누적: 에이스카운터 {md(b.lastDate)}까지, 아임웹 {b.imwebAsOf ? md(b.imwebAsOf) : "최신"} 수집 기준 · 에이스카운터 게시물 집계는 {md(ACE_POST_START)}부터
           </p>
           {topPosts.length ? (
             <div className="table-wrap">
               <table className="posts">
-                <thead><tr><th>구분</th><th>콘텐츠</th><th>페이지뷰</th><th>누적(아임웹)</th></tr></thead>
+                <thead>
+                  <tr>
+                    <th>구분</th>
+                    <th>콘텐츠</th>
+                    <th title="선택한 기간의 에이스카운터 페이지뷰">이 기간<br />페이지뷰</th>
+                    <th title={`게시 후 ${md(b.lastDate)}까지 에이스카운터 페이지뷰 합계. ${md(ACE_POST_START)} 이전 게시물은 ${md(ACE_POST_START)}부터만 집계됨`}>발행 후 누적<br />에이스카운터</th>
+                    <th title={`게시 후 ${b.imwebAsOf ? md(b.imwebAsOf) : "최신"} 수집 시점까지 아임웹 조회수`}>발행 후 누적<br />아임웹</th>
+                  </tr>
+                </thead>
                 <tbody>
                   {topPosts.map(([idx, x]) => {
                     const p = b.posts[idx];
@@ -433,6 +441,9 @@ export default function WebsiteDashboard({ b }: { b: WebsiteBundle }) {
                         <td>{p?.type && p.type !== "기타" ? <TypeTag t={p.type} /> : <span className="muted">기타</span>}</td>
                         <td className="title" title={p?.title}>{(p?.title ?? `게시물 ${idx}`).replace(/^(Brand Curation|Brand of the Month|Interview)\s*/i, "")}</td>
                         <td className="strong">{fmt(x)}</td>
+                        <td title={p?.aceComplete ? undefined : `${md(ACE_POST_START)} 이전 게시물 — ${md(ACE_POST_START)}부터 집계한 값`}>
+                          {p ? (p.aceComplete ? fmt(p.aceTotal) : <span className="muted">{fmt(p.aceTotal)}<span className="partial">{md(ACE_POST_START)}~</span></span>) : "–"}
+                        </td>
                         <td className="muted">{fmt(p?.imwebNow ?? null)}</td>
                       </tr>
                     );
