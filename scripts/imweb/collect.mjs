@@ -21,11 +21,13 @@ const mode = process.argv[2];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function launch(headless) {
-  try {
-    return await chromium.launch({ channel: "msedge", headless });
-  } catch {
-    return await chromium.launch({ headless });
+  // Chrome을 먼저 쓰고, 없으면 Edge, 그것도 없으면 Playwright 기본 브라우저
+  for (const channel of ["chrome", "msedge"]) {
+    try {
+      return await chromium.launch({ channel, headless });
+    } catch {}
   }
+  return await chromium.launch({ headless });
 }
 
 // 어떤 이유로든 멈추면 10분 뒤 스스로 종료 (자동 갱신 전체가 멈추지 않게)

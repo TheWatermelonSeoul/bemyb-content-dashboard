@@ -54,12 +54,13 @@ function daysBetween(from, to) {
 }
 
 async function launch(headless) {
-  // 회사 PC에 기본 설치된 Edge 를 먼저 쓰고, 없으면 Playwright 크로미움을 쓴다.
-  try {
-    return await chromium.launch({ channel: "msedge", headless });
-  } catch {
-    return await chromium.launch({ headless });
+  // Chrome을 먼저 쓰고, 없으면 Edge, 그것도 없으면 Playwright 기본 브라우저
+  for (const channel of ["chrome", "msedge"]) {
+    try {
+      return await chromium.launch({ channel, headless });
+    } catch {}
   }
+  return await chromium.launch({ headless });
 }
 
 /* ---------------- login ---------------- */
