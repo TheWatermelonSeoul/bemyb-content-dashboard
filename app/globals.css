@@ -92,3 +92,40 @@ th:first-child, td:first-child, th:nth-child(2), td:nth-child(2), th:nth-child(3
   .two { grid-template-columns: 1fr; }
   .bar-row { grid-template-columns: 110px 1fr 56px; }
 }
+
+/* ---- 홈페이지 탭 ---- */
+:root { --letter: #d9480f; --letter-text: #b3400c; }
+.period-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.field { display: inline-flex; gap: 6px; align-items: center; font-size: 13px; color: var(--text-secondary); }
+.field select, .field input { font: inherit; font-size: 13px; padding: 5px 8px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface-1); color: var(--text-primary); }
+.kpi-row { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+.kpi-row .kpi-delta { line-height: 1.5; }
+.sec-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; align-items: flex-start; }
+.letter-card { border: 1.5px solid var(--text-primary); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips button { font: inherit; font-size: 13px; padding: 6px 12px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface-1); color: var(--text-secondary); cursor: pointer; min-height: 32px; }
+.chips button.on { background: var(--text-primary); color: #fff; border-color: var(--text-primary); }
+.ttag { display: inline-block; font-size: 11px; padding: 2px 7px; border-radius: 4px; font-weight: 600; background: #eeede9; color: #3d3c39; }
+.ttag.t-0 { background: #e3eefb; color: #1d4f8f; }
+.ttag.t-1 { background: #fde8dc; color: #8a3208; }
+.ttag.t-2 { background: #e6f4ea; color: #0a5c2e; }
+.ttag.t-3 { background: #efe7fb; color: #5b2c91; }
+table.letters td.title, table.posts td.title { white-space: normal; min-width: 220px; max-width: 420px; text-align: left; }
+table.letters tr.grp td { text-align: left; font-size: 12px; font-weight: 700; color: var(--text-primary); padding-top: 14px; background: transparent; }
+table.letters tr.avg td { background: var(--surface-0); font-weight: 600; }
+table.letters tr.avg td:first-child { font-weight: 400; color: var(--text-secondary); }
+table.posts th:nth-child(3), table.posts td:nth-child(3) { text-align: right; }
+td.strong { font-weight: 700; }
+.muted { color: #6b6a66; }
+.ref { font-size: 11px; color: #6b6a66; font-weight: 400; }
+.wd-flag { color: var(--letter-text); font-weight: 700; margin-left: 2px; }
+.est { display: inline-block; margin-left: 6px; font-size: 10px; padding: 1px 5px; border-radius: 3px; background: var(--sample-bg); border: 1px solid var(--sample-border); color: #6b5300; font-weight: 600; cursor: help; }
+.kpi-delta .up, td .up { color: var(--good); font-weight: 600; }
+.kpi-delta .down, td .down { color: var(--critical); font-weight: 600; }
+.sub-block { margin-top: 16px; padding-top: 14px; border-top: 1px solid #eeede9; }
+.sub-block h3 { font-size: 14px; margin: 0 0 4px; }
+.card hr { border: 0; border-top: 1px solid #eeede9; margin: 14px 0 10px; }
+.split { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 6px; }
+.split-bar { height: 8px; border-radius: 4px; background: #9cc3ef; overflow: hidden; }
+.split-bar i { display: block; height: 100%; background: var(--series-1); }
+table.letters tr.avg td:nth-child(n+2) { text-align: right; }

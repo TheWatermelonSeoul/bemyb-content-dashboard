@@ -134,6 +134,23 @@ function parseAce({ html, kind }) {
       return after("방문유입출처").map((r) => ({ source: r[0], visits: num(r[1]) }));
     case "domains":
       return after("유입도메인").map((r) => ({ domain: r[0], visits: num(r[1]) }));
+    case "uvMonth":
+      // "2026년 11월 | 6496 | ..." → 월간기준 순방문수 (MAU)
+      return rows
+        .map((r) => [String(r[0] || "").match(/^(\d{4})년 (\d{2})월$/), r[1]])
+        .filter(([m]) => m)
+        .map(([m, v]) => ({ key: `${m[1]}-${m[2]}`, value: num(v) }));
+    case "uvWeek": {
+      // "2026년 48주 (11/23~11/29) | 2251 | ..." → 주간기준 순방문수 (WAU), 키 = 그 주 월요일
+      const out = [];
+      for (const r of rows) {
+        const m = String(r[0] || "").match(/^(\d{4})년 \d+주 \((\d{2})\/(\d{2})~(\d{2})\/(\d{2})\)/);
+        if (!m) continue;
+        const year = Number(m[2]) > Number(m[4]) ? Number(m[1]) - 1 : Number(m[1]); // 연말에 걸친 주
+        out.push({ key: `${year}-${m[2]}-${m[3]}`, value: num(r[1]) });
+      }
+      return out;
+    }
     default:
       return [];
   }
@@ -146,6 +163,13 @@ const REPORTS = {
   pages: [8, 2],
   sources: [3, 2],
   domains: [3, 7],
+  uvMonth: [2, 7],
+  uvWeek: [2, 7],
+};
+// 순방문수 리포트는 중복 기준(typeUv)과 보기 단위(vtype)를 함께 지정한다
+const REPORT_PARAMS = {
+  uvMonth: { vtype: "m", typeUv: "month" },
+  uvWeek: { vtype: "w", typeUv: "week" },
 };
 
 function reportUrl(kind, from, to, serviceKind) {
@@ -164,6 +188,7 @@ function reportUrl(kind, from, to, serviceKind) {
     sort_order: "asc",
     seg_opt: "all",
     SITE_SERVICE_KIND: serviceKind,
+    ...(REPORT_PARAMS[kind] || {}),
   });
   return `${BASE}/stat/control/${a}_${b}.amz?${p}`;
 }
@@ -248,6 +273,20 @@ async function collect() {
         s = addDays(e, 1);
       }
       writeJson(dailyFile, daily);
+
+      // 1-1) 순방문수: 월간기준(MAU)·주간기준(WAU, 월~일). 최근 3개월을 매번 다시 받아 덮어쓴다
+      const uvFile = path.join(OUT_SITE, "uv.json");
+      const uv = readJson(uvFile, { month: {}, week: {} });
+      const uvFrom = opt("from") && opt("from") < addDays(to, -92) ? opt("from") : addDays(to, -92);
+      for (const [kind, key] of [["uvMonth", "month"], ["uvWeek", "week"]]) {
+        const html = await fetchReport(kind, uvFrom, to);
+        const rows = await parser.evaluate(parseAce, { html, kind });
+        uv[key] = uv[key] || {};
+        for (const r of rows) if (typeof r.value === "number" && r.value > 0) uv[key][r.key] = r.value;
+      }
+      uv.collectedAt = new Date().toISOString();
+      writeJson(uvFile, uv);
+      console.log(`  순방문수(월간·주간) ${uvFrom} ~ ${to} 완료`);
 
       // 2) 날짜별 페이지·유입출처·유입도메인
       for (const date of daysBetween(from, to)) {
