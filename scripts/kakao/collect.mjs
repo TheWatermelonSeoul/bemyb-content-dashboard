@@ -19,12 +19,14 @@ const PROFILE = process.env.KAKAO_PROFILE_ID || "_xlZxlQT";
 const REPORT_URL = `https://business.kakao.com/space/${SPACE}/channel/${PROFILE}/statistics/reports`;
 const mode = process.argv[2];
 
+// Chrome을 먼저 쓰고, 없으면 Edge, 그것도 없으면 Playwright 기본 브라우저
 async function launch(headless) {
-  try {
-    return await chromium.launch({ channel: "msedge", headless });
-  } catch {
-    return await chromium.launch({ headless });
+  for (const channel of ["chrome", "msedge"]) {
+    try {
+      return await chromium.launch({ channel, headless });
+    } catch {}
   }
+  return await chromium.launch({ headless });
 }
 const read = (f, d) => {
   try {
