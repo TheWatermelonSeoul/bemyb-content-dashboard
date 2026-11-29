@@ -3468,5 +3468,20 @@
   "date": "2026-11-25",
   "friendCount": 11003,
   "friendAdd": 5
+ },
+ "2026-11-28": {
+  "date": "2026-11-28",
+  "friendCount": 11001,
+  "friendAdd": 1
+ },
+ "2026-11-27": {
+  "date": "2026-11-27",
+  "friendCount": 11002,
+  "friendAdd": 1
+ },
+ "2026-11-26": {
+  "date": "2026-11-26",
+  "friendCount": 11003,
+  "friendAdd": 3
  }
 }
