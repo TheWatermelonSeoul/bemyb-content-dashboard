@@ -1125,5 +1125,26 @@
   "newVisits": 335,
   "returnVisits": 151,
   "pageviews": 720
+ },
+ "2026-11-26": {
+  "date": "2026-11-26",
+  "visits": 458,
+  "newVisits": 381,
+  "returnVisits": 77,
+  "pageviews": 661
+ },
+ "2026-11-27": {
+  "date": "2026-11-27",
+  "visits": 377,
+  "newVisits": 332,
+  "returnVisits": 45,
+  "pageviews": 461
+ },
+ "2026-11-28": {
+  "date": "2026-11-28",
+  "visits": 475,
+  "newVisits": 468,
+  "returnVisits": 7,
+  "pageviews": 521
  }
 }
