@@ -178,11 +178,11 @@ export default function WebsiteDashboard({ b }: { b: WebsiteBundle }) {
   const allLetterCount = byType(b.aceLetters).length + byType(b.history).length;
 
   const pending = (pub: string, n: number) => <span className="muted">{md(addDays(pub, n))} 예정</span>;
-  const DateCell = ({ d, est }: { d: string; est?: boolean }) => (
+  const DateCell = ({ d, est, sent }: { d: string; est?: boolean; sent?: string }) => (
     <>
-      {mdw(d)}
+      <span title={sent ? `카카오톡 발송 ${sent}` : "카카오톡 발송 기록 없음 (자동 추정)"}>{mdw(d)}</span>
       {weekday(d) !== 3 ? <span className="wd-flag" title="수요일이 아닌 날 발행">*</span> : null}
-      {est ? <span className="est" title="성과 시트에 날짜가 없어 아임웹 작성일로 추정한 발행일 (data/letters/history.json 에서 수정)">추정</span> : null}
+      {est ? <span className="est" title="카카오톡 발송 기록을 찾지 못해 추정한 발행일 (data/letters/overrides.json 에서 수정)">추정</span> : null}
     </>
   );
 
@@ -363,7 +363,7 @@ export default function WebsiteDashboard({ b }: { b: WebsiteBundle }) {
                 const base = others.length >= 3 ? avg(others) : null;
                 return (
                   <tr key={l.idx}>
-                    <td><DateCell d={l.publishDate} /></td>
+                    <td><DateCell d={l.publishDate} est={l.dateStatus === "auto"} sent={l.kakaoSentAt} /></td>
                     <td><TypeTag t={l.type} /></td>
                     <td className="title" title={l.title}>{l.title.replace(/^(Brand Curation|Brand of the Month|Interview)\s*/i, "")}</td>
                     <td>{d1 === null ? pending(l.publishDate, 1) : fmt(d1)}{l.imwebD1 !== null ? <div className="ref">아임웹 {fmt(l.imwebD1)}</div> : null}</td>
@@ -379,7 +379,7 @@ export default function WebsiteDashboard({ b }: { b: WebsiteBundle }) {
               ) : null}
               {histRows.map((h) => (
                 <tr key={h.title + h.publishDate}>
-                  <td><DateCell d={h.publishDate} est={h.dateStatus === "estimated"} /></td>
+                  <td><DateCell d={h.publishDate} est={h.dateStatus === "estimated"} sent={h.kakaoSentAt} /></td>
                   <td><TypeTag t={h.type} /></td>
                   <td className="title" title={h.title}>{h.title}</td>
                   <td>{fmt(h.d1)}</td>
@@ -401,7 +401,7 @@ export default function WebsiteDashboard({ b }: { b: WebsiteBundle }) {
         <p className="sub" style={{ marginTop: 10 }}>
           {showAll ? "전체 레터를 보고 있습니다. " : "선택한 기간에 발행된 레터 (없으면 최근 4건). "}
           <a href="#" onClick={(e) => { e.preventDefault(); setShowAll(!showAll); }}>{showAll ? "기간 레터만 보기" : `전체 레터 보기 (${allLetterCount}건)`}</a>
-          {" "}· * 수요일이 아닌 날 발행 · 1~6월은 시트에 있는 값(익일)만 표시
+          {" "}· 발행일 = 카카오톡 발송일(마우스를 올리면 발송 시각) · * 수요일이 아닌 날 발행 · 1~6월은 시트에 있는 값(익일)만 표시
         </p>
         {chartLetters.length ? (
           <div className="sub-block">

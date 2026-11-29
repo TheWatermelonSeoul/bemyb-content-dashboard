@@ -1,5 +1,5 @@
 {
- "설명": "성과 시트(아임웹 조회수 기준)에서 옮긴 마이비레터 익일·1주일·2주일 뒤 기록. dateStatus가 estimated인 발행일은 아임웹 작성일로 추정한 값이니 확인 후 고치고 confirmed로 바꾸세요.",
+ "설명": "성과 시트(아임웹 조회수 기준)에서 옮긴 마이비레터 익일·1주일·2주일 뒤 기록. 발행일 = 카카오톡 메시지 실제 발송일(data/kakao/messages.json 대조).",
  "source": "[BX2팀] 비마이비 2026 콘텐츠 성과 (2026-11-29 기준)",
  "letters": [
   {
@@ -12,7 +12,9 @@
    "imwebCode": "p202601077ca16e542b516",
    "d1": 1062,
    "d7": null,
-   "d14": null
+   "d14": null,
+   "kakaoSentAt": "2026-01-07 16:00",
+   "kakaoTitle": "257호 | 2026년 브랜드 업계 트렌드를 전망하다 오늘은 새해를 "
   },
   {
    "label": "인터뷰 호소다 다카히로",
@@ -24,7 +26,9 @@
    "imwebCode": "p2026011219fb94e479104",
    "d1": 667,
    "d7": null,
-   "d14": null
+   "d14": null,
+   "kakaoSentAt": "2026-01-14 16:00",
+   "kakaoTitle": "[인터뷰] TBWA/하쿠호도 호소다 다카히로 CCO | 센스란 내가 "
   },
   {
    "label": "#258 최강록",
@@ -36,7 +40,9 @@
    "imwebCode": "p202601213d3f9a22dc160",
    "d1": 1215,
    "d7": null,
-   "d14": null
+   "d14": null,
+   "kakaoSentAt": "2026-01-21 16:00",
+   "kakaoTitle": "258호 | 안경 뒤에 숨겨진 최강록만의 무해한 브랜딩 우리는 왜 최"
   },
   {
    "label": "1월의브랜드",
@@ -48,7 +54,9 @@
    "imwebCode": "p20260127faa3debe582d1",
    "d1": 676,
    "d7": null,
-   "d14": null
+   "d14": null,
+   "kakaoSentAt": "2026-01-28 16:00",
+   "kakaoTitle": "🏆1월의브랜드🏆 국내 최대 브랜드 커뮤니티 비마이비가 브랜드의 관점으"
   },
   {
    "label": "#259 미식축구",
@@ -60,7 +68,9 @@
    "imwebCode": "p20260203ebc67130c2896",
    "d1": 260,
    "d7": null,
-   "d14": null
+   "d14": null,
+   "kakaoSentAt": "2026-02-04 16:00",
+   "kakaoTitle": "259호 | 미식축구 속, 우리만 몰랐던 브랜드 세계관 찾기 세계가 "
   },
   {
    "label": "#260 AI 마케팅",
@@ -72,7 +82,9 @@
    "imwebCode": "p2026021002e01820beeac",
    "d1": 776,
    "d7": null,
-   "d14": null
+   "d14": null,
+   "kakaoSentAt": "2026-02-11 16:00",
+   "kakaoTitle": "260호 | AI 마케팅, 이렇게 하시면 됩니다 이제 우리 삶에, 일"
   },
   {
    "label": "2월의브랜드",
@@ -84,7 +96,9 @@
    "imwebCode": "p202602241d0b3193736e7",
    "d1": 277,
    "d7": null,
-   "d14": null
+   "d14": null,
+   "kakaoSentAt": "2026-02-25 16:00",
+   "kakaoTitle": "🏆2월의브랜드🏆 국내 최대 브랜드 커뮤니티 비마이비가 브랜드의 관점으"
   },
   {
    "label": "#261 한화손해보험",
@@ -96,7 +110,9 @@
    "imwebCode": "p20260226041472ff6ec74",
    "d1": 262,
    "d7": null,
-   "d14": null
+   "d14": null,
+   "kakaoSentAt": "2026-02-27 16:00",
+   "kakaoTitle": "261호 | 여성의 일상에 다시 시동을 걸다, 한화손해보험 우리 삶 "
   },
   {
    "label": "#262 디저트 트렌드",
@@ -108,7 +124,9 @@
    "imwebCode": "p202603049fb8ff660567e",
    "d1": 1175,
    "d7": null,
-   "d14": null
+   "d14": null,
+   "kakaoSentAt": "2026-03-04 16:00",
+   "kakaoTitle": "262호 | 넥스트 두쫀쿠는? K-디저트 트렌드 리포트 오늘은 시조새"
   },
   {
    "label": "#263 신세계백화점",
@@ -120,7 +138,9 @@
    "imwebCode": "p202603109d1b877b37940",
    "d1": 568,
    "d7": null,
-   "d14": null
+   "d14": null,
+   "kakaoSentAt": "2026-03-11 16:00",
+   "kakaoTitle": "263호 | 끌어당김의 법칙, 신세계백화점이 다시 쓰다 국내 최초의 "
   },
   {
    "label": "#264 GS칼텍스",
@@ -132,7 +152,9 @@
    "imwebCode": "p2026031761496ee6f853a",
    "d1": 454,
    "d7": null,
-   "d14": null
+   "d14": null,
+   "kakaoSentAt": "2026-03-18 16:00",
+   "kakaoTitle": "264호 | 기름 한 방울 안 나는 나라에서 GS칼텍스가 선택 받는 "
   },
   {
    "label": "#265 매거진 B",
@@ -144,7 +166,9 @@
    "imwebCode": "p20260318db50724796b3c",
    "d1": 550,
    "d7": null,
-   "d14": null
+   "d14": null,
+   "kakaoSentAt": "2026-03-20 16:00",
+   "kakaoTitle": "265호 | 매거진 <B> 101호 기획안_TBD 브랜드와 밸런스를 "
   },
   {
    "label": "3월의브랜드",
@@ -156,7 +180,10 @@
    "imwebCode": "p20260325c3d9c49c4ffed",
    "d1": 351,
    "d7": null,
-   "d14": null
+   "d14": null,
+   "kakaoSentAt": "2026-03-25 16:00",
+   "kakaoTitle": "1500만 관객을 눈 앞에 둔 거장항준의 '왕사남'부터 리사의 역동적",
+   "kakaoMatch": "제목이 달라 내용·순서로 짝지음"
   },
   {
    "label": "인터뷰 한명수",
@@ -164,11 +191,13 @@
    "title": "우아한형제들 한명수 CCO | 잠깐, 내가 이 일을 왜 하고 있는 거지?",
    "type": "인터뷰",
    "publishDate": "2026-07-01",
-   "dateStatus": "estimated",
+   "dateStatus": "confirmed",
    "imwebCode": "p2026062635aaffcf54487",
    "d1": 850,
    "d7": 1386,
-   "d14": 1487
+   "d14": 1487,
+   "kakaoSentAt": "2026-07-01 16:00",
+   "kakaoTitle": "우아한형제들 한명수 CCO, '지금까지 쌓아온 것을 버려야 바뀌죠' "
   },
   {
    "label": "#273 촉감 마케팅",
@@ -176,11 +205,14 @@
    "title": "#273 더 만지고 싶게 만들어라, 촉감 마케팅 리포트",
    "type": "브랜드 큐레이션",
    "publishDate": "2026-07-08",
-   "dateStatus": "estimated",
+   "dateStatus": "confirmed",
    "imwebCode": "p2026070730af93ea0f84e",
    "d1": 910,
    "d7": 4186,
-   "d14": 4439
+   "d14": 4439,
+   "kakaoSentAt": "2026-07-08 16:00",
+   "kakaoTitle": "요즘 '왁뿌'를 브랜드 담당자가 똑똑하게 쓰는 법!🫳🎵 말랑, 딸깍,",
+   "kakaoMatch": "제목이 달라 내용·순서로 짝지음"
   },
   {
    "label": "#274 데스커",
@@ -188,11 +220,13 @@
    "title": "#274 데스커, 이제 책상 브랜드라고만 부르면 섭섭해요",
    "type": "브랜드 큐레이션",
    "publishDate": "2026-07-15",
-   "dateStatus": "estimated",
+   "dateStatus": "confirmed",
    "imwebCode": "p202607137cf8488846f4f",
    "d1": 420,
    "d7": 568,
-   "d14": 653
+   "d14": 653,
+   "kakaoSentAt": "2026-07-15 16:00",
+   "kakaoTitle": "데스커, 이제 책상 브랜드라고만 부르면 섭섭해요🛋️ 책상으로 시작해 "
   },
   {
    "label": "#275 스프라이트",
@@ -200,11 +234,13 @@
    "title": "#275 기다렸지? 올해도 워터밤을 적셔줄 스프라이트",
    "type": "브랜드 큐레이션",
    "publishDate": "2026-07-22",
-   "dateStatus": "estimated",
+   "dateStatus": "confirmed",
    "imwebCode": "p202607212496aa1638a64",
    "d1": 253,
    "d7": 406,
-   "d14": 511
+   "d14": 511,
+   "kakaoSentAt": "2026-07-22 16:00",
+   "kakaoTitle": "기다렸지? 올해도 워터밤을 적셔줄 스프라이트💦💚 쏟아지는 물줄기와 초"
   },
   {
    "label": "7월의브랜드",
@@ -212,11 +248,14 @@
    "title": "2026년 7월의브랜드",
    "type": "이달의브랜드",
    "publishDate": "2026-07-29",
-   "dateStatus": "estimated",
+   "dateStatus": "confirmed",
    "imwebCode": "p20260729bd59e2dbbdcbd",
    "d1": 442,
    "d7": 649,
-   "d14": 799
+   "d14": 799,
+   "kakaoSentAt": "2026-07-29 16:00",
+   "kakaoTitle": "야-호~! 실력과 진정성이 만든 역주행 ATTACK💘 역주행 신드롬을",
+   "kakaoMatch": "제목이 달라 내용·순서로 짝지음"
   },
   {
    "label": "특집 AI 세션",
@@ -224,11 +263,13 @@
    "title": "특집 | GPT와 CODEX의 차이를 모르면 이제 이직 못합니다",
    "type": "특집",
    "publishDate": "2026-08-05",
-   "dateStatus": "estimated",
+   "dateStatus": "confirmed",
    "imwebCode": "p20260805a4b2e252525ff",
    "d1": 1228,
    "d7": 1534,
-   "d14": 3090
+   "d14": 3090,
+   "kakaoSentAt": "2026-08-05 16:00",
+   "kakaoTitle": "\"GPT와 CODEX의 차이를 아세요?\" 면접에서 이런 질문을 받는다"
   },
   {
    "label": "#276 빅뱅",
@@ -236,23 +277,28 @@
    "title": "#276 20년 차 아이돌의 N주년 마케팅, 축하도 VIP에 걸맞게",
    "type": "브랜드 큐레이션",
    "publishDate": "2026-08-12",
-   "dateStatus": "estimated",
+   "dateStatus": "confirmed",
    "imwebCode": "p20260812ea35759c8f649",
    "d1": 528,
    "d7": 756,
-   "d14": 899
+   "d14": 899,
+   "kakaoSentAt": "2026-08-12 16:00",
+   "kakaoTitle": "20년 차 아이돌의 감다살 N주년 마케팅이 궁금해?!👑 올해로 데뷔 "
   },
   {
    "label": "인터뷰 허재영",
    "sheetLabel": "인터뷰 | 허재영",
    "title": "누누 허재영 대표｜치열하게 상상하고 기꺼이 실행해라",
    "type": "인터뷰",
-   "publishDate": "2026-08-13",
-   "dateStatus": "estimated",
+   "publishDate": "2026-08-19",
+   "dateStatus": "confirmed",
    "imwebCode": "p20260813232fcd5c9e960",
    "d1": 482,
    "d7": 737,
-   "d14": 853
+   "d14": 853,
+   "kakaoSentAt": "2026-08-19 16:00",
+   "kakaoTitle": "100여개 브랜드의 콜라보를 담당한 크리에이티브 디렉터는 뭐가 다를까",
+   "kakaoMatch": "제목이 달라 내용·순서로 짝지음"
   },
   {
    "label": "8월의브랜드",
@@ -260,11 +306,14 @@
    "title": "2026년 8월의브랜드",
    "type": "이달의브랜드",
    "publishDate": "2026-08-26",
-   "dateStatus": "estimated",
+   "dateStatus": "confirmed",
    "imwebCode": "p20260825b77cb56926994",
    "d1": 492,
    "d7": 736,
-   "d14": 902
+   "d14": 902,
+   "kakaoSentAt": "2026-08-26 16:00",
+   "kakaoTitle": "맥모닝도 긴장하게 만든 그 함바, 아니 햄버거집?!🍔☀️ 대중성과 프",
+   "kakaoMatch": "제목이 달라 내용·순서로 짝지음"
   },
   {
    "label": "#277 맥주",
@@ -272,11 +321,13 @@
    "title": "#277 미션 : 맥주 브랜드에서 알코올을 빼라",
    "type": "브랜드 큐레이션",
    "publishDate": "2026-09-02",
-   "dateStatus": "estimated",
+   "dateStatus": "confirmed",
    "imwebCode": "p20260902cc589eaf66bf6",
    "d1": 462,
    "d7": 686,
-   "d14": 794
+   "d14": 794,
+   "kakaoSentAt": "2026-09-02 16:00",
+   "kakaoTitle": "술에서 알코올을 빼면, 맥주 브랜드는 도대체 뭘 하라구요?😧 술을 대"
   },
   {
    "label": "#278 e스포츠",
@@ -284,11 +335,13 @@
    "title": "#278 e스포츠도 스포츠인가요? 확실한 건 브랜드입니다",
    "type": "브랜드 큐레이션",
    "publishDate": "2026-09-09",
-   "dateStatus": "estimated",
+   "dateStatus": "confirmed",
    "imwebCode": "p20260908d98a6e4ee06ec",
    "d1": 419,
    "d7": 598,
-   "d14": 708
+   "d14": 708,
+   "kakaoSentAt": "2026-09-09 16:00",
+   "kakaoTitle": "젠장, 또 e스포츠야. 마케터라면 이제 모른 척할 수 없는 3가지 기"
   },
   {
    "label": "#279 디앤디파트먼트",
@@ -296,23 +349,27 @@
    "title": "#279 딸깍 한 번이면 모든 것이 바뀌는 세상에, ‘롱 라이프’를 그리다",
    "type": "브랜드 큐레이션",
    "publishDate": "2026-09-16",
-   "dateStatus": "estimated",
+   "dateStatus": "confirmed",
    "imwebCode": "p2026091529ae381a72c3e",
    "d1": 369,
    "d7": 566,
-   "d14": 633
+   "d14": 633,
+   "kakaoSentAt": "2026-09-16 16:00",
+   "kakaoTitle": "모든 것이 빠르게 변하는 오늘, 그럼에도 오랫동안 사랑받는 브랜드는 "
   },
   {
    "label": "#280 글렌파",
    "sheetLabel": "#280 글렌파",
    "title": "#280 효율이 정답인 시대, 브랜드에게 비효율이 필요한 이유",
    "type": "브랜드 큐레이션",
-   "publishDate": "2026-09-16",
-   "dateStatus": "estimated",
+   "publishDate": "2026-09-18",
+   "dateStatus": "confirmed",
    "imwebCode": "p20260916b394c7b9c94a3",
    "d1": 496,
    "d7": 589,
-   "d14": 647
+   "d14": 647,
+   "kakaoSentAt": "2026-09-18 11:00",
+   "kakaoTitle": "190년을 간직한 위스키 브랜드 ‘글렌파클라스’에서, 오래가는 브랜드"
   },
   {
    "label": "특집 에디팅",
@@ -320,11 +377,13 @@
    "title": "특집 | 130만 매거진과 23년 차 에디터가 말하는 ‘잘 만든 콘텐츠’",
    "type": "특집",
    "publishDate": "2026-09-23",
-   "dateStatus": "estimated",
+   "dateStatus": "confirmed",
    "imwebCode": "p202609239a80d66303f62",
    "d1": 455,
    "d7": 597,
-   "d14": 765
+   "d14": 765,
+   "kakaoSentAt": "2026-09-23 16:00",
+   "kakaoTitle": "130만 매거진과 23년차 에디터에게 물었습니다, 좋은 콘텐츠를 만드"
   },
   {
    "label": "9월의브랜드",
@@ -332,23 +391,28 @@
    "title": "2026년 9월의브랜드",
    "type": "이달의브랜드",
    "publishDate": "2026-09-30",
-   "dateStatus": "estimated",
+   "dateStatus": "confirmed",
    "imwebCode": "p2026093041b3ecff86ab5",
    "d1": 568,
    "d7": 801,
-   "d14": 978
+   "d14": 978,
+   "kakaoSentAt": "2026-09-30 16:00",
+   "kakaoTitle": "책갈피 랜덤깡 대란을 만들다, 민음사가 보여준 출판 마케팅🥐🔖 괜히 ",
+   "kakaoMatch": "제목이 달라 내용·순서로 짝지음"
   },
   {
    "label": "인터뷰 최인아",
    "sheetLabel": "인터뷰 | 최인아",
    "title": "최인아책방 최인아 대표｜직장인으로 29년 직업인으로 10년, 내 힘이 세상에 쓰이기까지",
    "type": "인터뷰",
-   "publishDate": "2026-10-02",
-   "dateStatus": "estimated",
+   "publishDate": "2026-10-07",
+   "dateStatus": "confirmed",
    "imwebCode": "p20261002d63c786daa3fa",
    "d1": 710,
    "d7": 1071,
-   "d14": 1206
+   "d14": 1206,
+   "kakaoSentAt": "2026-10-07 16:00",
+   "kakaoTitle": "최인아 대표가 말하는 ‘나를 위해 일한다’는 건 무엇일까요? 제일기획"
   },
   {
    "label": "#281 서브스택",
@@ -356,11 +420,14 @@
    "title": "#281 알고리즘에 지친 시대, 브랜드가 선택한 플랫폼",
    "type": "브랜드 큐레이션",
    "publishDate": "2026-10-14",
-   "dateStatus": "estimated",
+   "dateStatus": "confirmed",
    "imwebCode": "p20261013501b3919567ff",
    "d1": 615,
    "d7": 901,
-   "d14": 1046
+   "d14": 1046,
+   "kakaoSentAt": "2026-10-14 16:00",
+   "kakaoTitle": "AI 콘텐츠가 넘쳐나는 시대, 마케터라면 주목해야 할 플랫폼을 소개합",
+   "kakaoMatch": "제목이 달라 내용·순서로 짝지음"
   },
   {
    "label": "#282 조직문화",
@@ -368,23 +435,28 @@
    "title": "#282 제품이 아닌 ‘우리’로 팬덤을 모으는 브랜딩 전략",
    "type": "브랜드 큐레이션",
    "publishDate": "2026-10-21",
-   "dateStatus": "estimated",
+   "dateStatus": "confirmed",
    "imwebCode": "p20261021c025a3ee547f7",
    "d1": 533,
    "d7": 1009,
-   "d14": 1205
+   "d14": 1205,
+   "kakaoSentAt": "2026-10-21 16:00",
+   "kakaoTitle": "자꾸 찾아보고 공유하게 되는 브랜드 계정의 공통점은?!🔎 직장인의 일",
+   "kakaoMatch": "제목이 달라 내용·순서로 짝지음"
   },
   {
    "label": "#283 벽제갈비",
    "sheetLabel": "#283 벽제갈비",
    "title": "#283 우리가 파는 것은 한우가 아닌 문화",
    "type": "브랜드 큐레이션",
-   "publishDate": "2026-10-22",
-   "dateStatus": "estimated",
+   "publishDate": "2026-10-23",
+   "dateStatus": "confirmed",
    "imwebCode": "p2026102256c0010cfe262",
    "d1": 581,
    "d7": 646,
-   "d14": 830
+   "d14": 830,
+   "kakaoSentAt": "2026-10-23 10:00",
+   "kakaoTitle": "맛집과 브랜드의 차이는 어떻게 만들어질까요?🧑‍🍳 노포에서 시작해 해"
   },
   {
    "label": "10월의브랜드",
@@ -392,11 +464,14 @@
    "title": "2026년 10월의브랜드",
    "type": "이달의브랜드",
    "publishDate": "2026-10-28",
-   "dateStatus": "estimated",
+   "dateStatus": "confirmed",
    "imwebCode": "p20261027b278a0c96184e",
    "d1": 499,
    "d7": 674,
-   "d14": 829
+   "d14": 829,
+   "kakaoSentAt": "2026-10-28 16:00",
+   "kakaoTitle": "치이카와가 음악방송에?! 화제를 만든 최신 브랜딩 사례 모음🤳 아이돌",
+   "kakaoMatch": "제목이 달라 내용·순서로 짝지음"
   },
   {
    "label": "#284 디자인",
@@ -404,11 +479,13 @@
    "title": "#284 레드닷 디자인 어워드 4관왕으로 이끈 가장 디자인적인 질문",
    "type": "브랜드 큐레이션",
    "publishDate": "2026-10-30",
-   "dateStatus": "estimated",
+   "dateStatus": "confirmed",
    "imwebCode": "p202610304063b30a913fe",
    "d1": 628,
    "d7": 804,
-   "d14": 944
+   "d14": 944,
+   "kakaoSentAt": "2026-10-30 14:00",
+   "kakaoTitle": "‘좋은 디자인’은 무엇일까요?🎨 수많은 레퍼런스와 AI 툴로 누구나 "
   },
   {
    "label": "#285 BBA",
@@ -420,7 +497,9 @@
    "imwebCode": "p20261104679cf2d47ae36",
    "d1": 383,
    "d7": 661,
-   "d14": 866
+   "d14": 866,
+   "kakaoSentAt": "2026-11-04 16:00",
+   "kakaoTitle": "출판사가 ‘올해의 브랜드’라고요?🏆 비마이비와 비즈한국이 공동 주관하"
   },
   {
    "label": "#286 치이카와",
@@ -432,7 +511,9 @@
    "imwebCode": "p20261110d717611a522d6",
    "d1": 633,
    "d7": 912,
-   "d14": 1114
+   "d14": 1114,
+   "kakaoSentAt": "2026-11-11 16:00",
+   "kakaoTitle": "삶에 지친 어른들이 치이카와에 열광하는 이유!🐹😺🐰 누적 관객 300"
   },
   {
    "label": "#287 한정선",
@@ -444,7 +525,9 @@
    "imwebCode": "p20261117f196d26c281c8",
    "d1": 585,
    "d7": 947,
-   "d14": null
+   "d14": null,
+   "kakaoSentAt": "2026-11-18 16:00",
+   "kakaoTitle": "다 먹고 남은 찹쌀떡 포장지까지 중고거래에 올라온 그 브랜드🍡 성수동"
   },
   {
    "label": "11월의브랜드",
@@ -456,7 +539,9 @@
    "imwebCode": "p202611245bfdd8f563481",
    "d1": 653,
    "d7": null,
-   "d14": null
+   "d14": null,
+   "kakaoSentAt": "2026-11-25 16:00",
+   "kakaoTitle": "‘출판계의 러쉬’가 보여준 남다른 팝업 전략🎪 독특한 도서 큐레이션과"
   }
  ]
 }

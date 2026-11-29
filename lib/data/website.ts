@@ -29,7 +29,9 @@ export type AceLetter = {
   label: string;
   type: LetterType;
   publishDate: string;
-  dateStatus: "auto" | "confirmed";
+  dateStatus: "auto" | "confirmed" | "kakao";
+  /** 카카오톡 발송 시각 (있으면) */
+  kakaoSentAt?: string;
   /** 날짜별 페이지뷰 (PC+모바일) */
   daily: Record<string, number>;
   /** 같은 레터의 아임웹 참고값 (성과 시트 익일 또는 아임웹 스냅샷) */
@@ -42,6 +44,7 @@ export type HistoryLetter = {
   type: LetterType;
   publishDate: string;
   dateStatus: "confirmed" | "estimated";
+  kakaoSentAt?: string;
   d1: number | null;
   d7: number | null;
   d14: number | null;
@@ -197,6 +200,14 @@ export function loadWebsiteBundle(): WebsiteBundle | null {
 
   // 이전 기록 (성과 시트)
   type HistFile = { letters: (Omit<HistoryLetter, "imwebSeries" | "imwebNow"> & { imwebCode?: string })[] };
+  // 카카오톡 메시지 발송 기록 (레터 발행일 = 실제 발송일). 발송 수가 0 이하인 테스트·취소 건은 뺀다
+  type KMsg = { at: number; send: number | null; title: string };
+  const kakaoSends = Object.values(readJson<Record<string, KMsg>>(path.join(ROOT, "data", "kakao", "messages.json")) ?? {})
+    .filter((m) => (m.send ?? 0) > 0)
+    .map((m) => {
+      const kst = new Date(m.at + 9 * 3600e3).toISOString();
+      return { date: kst.slice(0, 10), time: kst.slice(11, 16), title: m.title };
+    });
   const histRaw = readJson<HistFile>(path.join(ROOT, "data", "letters", "history.json"))?.letters ?? [];
   const history: HistoryLetter[] = histRaw.map((h) => {
     const series = imwebSeries(h.imwebCode ?? null, h.title);
@@ -207,6 +218,7 @@ export function loadWebsiteBundle(): WebsiteBundle | null {
       type: h.type,
       publishDate: h.publishDate,
       dateStatus: h.dateStatus,
+      kakaoSentAt: h.kakaoSentAt,
       d1: h.d1,
       d7: h.d7,
       d14: h.d14,
@@ -225,14 +237,24 @@ export function loadWebsiteBundle(): WebsiteBundle | null {
     if (!type) continue;
     const daily = postDaily[idx] ?? {};
     let publishDate = ov.publishDate;
+    let status: AceLetter["dateStatus"] = ov.publishDate ? "confirmed" : "auto";
+    let kakaoSentAt: string | undefined;
     if (!publishDate) {
       if (!p.firstSeen || p.firstSeen <= ACE_POST_START) continue; // 집계 시작 전부터 있던 글
-      // 공개 목록에 처음 보인 날 앞뒤로 페이지뷰가 30 이상 처음 나온 날을 발행일로 본다
-      publishDate = p.firstSeen;
-      for (let d = addDays(p.firstSeen, -3); d <= p.firstSeen; d = addDays(d, 1)) {
-        if ((daily[d] ?? 0) >= 30) {
-          publishDate = d;
-          break;
+      // 1순위: 공개 목록에 처음 보인 날 기준 앞 3일~당일 사이의 카카오톡 발송일 (가장 늦은 것)
+      const k = kakaoSends.filter((m) => m.date >= addDays(p.firstSeen!, -3) && m.date <= p.firstSeen!).sort((a, b) => b.date.localeCompare(a.date))[0];
+      if (k) {
+        publishDate = k.date;
+        kakaoSentAt = `${k.date} ${k.time}`;
+        status = "kakao";
+      } else {
+        // 2순위: 페이지뷰가 30 이상 처음 나온 날
+        publishDate = p.firstSeen;
+        for (let d = addDays(p.firstSeen, -3); d <= p.firstSeen; d = addDays(d, 1)) {
+          if ((daily[d] ?? 0) >= 30) {
+            publishDate = d;
+            break;
+          }
         }
       }
     }
@@ -251,7 +273,8 @@ export function loadWebsiteBundle(): WebsiteBundle | null {
       label: ov.label ?? autoLabel(p.title, type),
       type,
       publishDate,
-      dateStatus: ov.publishDate ? "confirmed" : "auto",
+      dateStatus: status,
+      kakaoSentAt,
       daily: pubDaily,
       imwebD1,
     });
