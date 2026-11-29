@@ -204,11 +204,8 @@ export default function WebsiteDashboard({ b }: { b: WebsiteBundle }) {
         return { label: x.l.label, color: COLORS[k], publishDate: x.pub, dashed: false, nonWed: weekday(x.pub) !== 3, points: pts };
       }
       const h = x.h as HistoryLetter;
+      // 이전 기록은 성과 시트에 기록한 D+1·D+7·D+14만 그린다 (아임웹 자동 저장값은 기록 시각이 달라 섞지 않음)
       const m = new Map<number, number>();
-      for (const [d, val] of Object.entries(h.imwebSeries)) {
-        const n = diffDays(h.publishDate, d);
-        if (n >= 1 && n <= 27) m.set(n, val);
-      }
       if (h.d1 !== null) m.set(1, h.d1);
       if (h.d7 !== null) m.set(7, h.d7);
       if (h.d14 !== null) m.set(14, h.d14);
@@ -406,7 +403,7 @@ export default function WebsiteDashboard({ b }: { b: WebsiteBundle }) {
         {chartLetters.length ? (
           <div className="sub-block">
             <h3>발행 후 누적 조회수 추이</h3>
-            <p className="sub">가로축 = 발행 후 일수(D+1~D+27). 점에 마우스를 올리면 날짜·요일이 보입니다. 실선 = 에이스카운터, 점선 = 이전 기록(아임웹) · 빈 원 = 수요일이 아닌 날 발행</p>
+            <p className="sub">가로축 = 발행 후 일수(D+1~D+27). 점에 마우스를 올리면 날짜·요일이 보입니다. 실선 = 에이스카운터(매일), 점선 = 이전 기록(성과 시트의 D+1·D+7·D+14만) · 빈 원 = 수요일이 아닌 날 발행</p>
             <LetterCumulativeChart series={chartLetters} />
           </div>
         ) : null}
