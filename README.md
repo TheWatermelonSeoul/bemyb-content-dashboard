@@ -97,3 +97,16 @@ npm run imweb:collect    # 관리자 > 게시물 목록(100개씩)에서 조회�
   - 게시물별 집계가 2026-11-21부터라, 그 이전 레터는 성과 시트(아임웹 조회수) 기록을 `data/letters/history.json` 에 옮겨 '이전 기록'으로 따로 보여준다.
   - `history.json` 의 `dateStatus: "estimated"` 발행일은 아임웹 작성일로 추정한 값. 확인 후 고치고 `confirmed` 로 바꾼다.
   - 새 레터는 공개 목록(posts.json)에 처음 보인 날 기준으로 자동 인식한다. 발행일·이름·구분이 틀리면 `data/letters/overrides.json` 에 게시물 번호(idx)로 적는다.
+
+## 인스타그램 게시물 D+N 기록 (2026-11-29)
+
+```bash
+npm run meta:collect    # 계정·게시물 지표 수집 (기존) + 게시물별 수집일 스냅샷 저장
+npm run meta:ads        # 광고(Meta Marketing API) 수집
+```
+
+- 성과 시트처럼 게시물별 익일·+7일 조회수를 자동으로 기록한다. 매일 09:30 수집 기준이라 D+1 = 다음날 09:30, D+7 = 7일 뒤 09:30 누적값. 시트의 '익일 오후 / +6일 오후'와는 기록 시각이 달라 값이 조금 다를 수 있다 (D+6 오전은 아직 1주일이 안 지나 시트와 기준일이 달라짐 → D+7을 쓴다).
+- 저장 위치: `data/instagram/media.json` 의 각 게시물에 `history: { "YYYY-MM-DD": { at, views, reach, likes, comments, saves, shares, interactions } }` 로 날짜별 스냅샷이 쌓인다. 그날 이미 값이 있으면 덮어쓰지 않는다 (하루 중 여러 번 돌려도 09:30 값 유지).
+- 콘텐츠 구분: 브랜드뉴스 / 마이비레터 연계 / 세션·이벤트 세 가지.
+- 광고: Meta 광고 계정(`act_...`)을 연결해 자동 수집한다 (`META_AD_ACCOUNT_ID`, 토큰에 `ads_read` 권한 필요). 저장 위치: `data/instagram/ads.json` — 광고(ad)별 일자별 집행 수치(지출·노출·도달·클릭·CTR·CPC)와 기간 합계. 인스타그램 게재지면만 모은다 (`publisher_platforms: ["instagram"]`).
+- 광고가 걸린 게시물은 일반 게시물 평균(참여율 등)에서 제외해 오가닉 수치가 광고로 왜곡되지 않게 한다.

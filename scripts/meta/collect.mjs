@@ -7,7 +7,7 @@
  * 저장 위치 (data/instagram)
  *   account.json  계정 정보 (팔로워 수 등, 수집 시점 기준)
  *   daily.json    날짜별 계정 지표 { "YYYY-MM-DD": { reach, profile_views, ... } }
- *   media.json    게시물별 성과 (수집 시점 누적값)
+ *   media.json    게시물별 성과 (수집 시점 누적값) + history: 수집일별 누적값 (D+1·D+7 계산용)
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -127,6 +127,8 @@ while (next && list.length < 100) {
 }
 const MEDIA_METRICS = ["reach", "saved", "shares", "views", "total_interactions"];
 const prevMedia = readJson("media.json", { items: {} }).items ?? {};
+// 수집일(한국 날짜). 매일 09:30 수집 → 게시일+1 날짜의 값 = D+1, +7 = D+7
+const snapDay = ymd(Date.now());
 const items = { ...prevMedia };
 for (const m of list.slice(0, 100)) {
   const ins = {};
@@ -143,9 +145,19 @@ for (const m of list.slice(0, 100)) {
       }
     }
   }
+  const now = {
+    views: ins.views ?? null,
+    reach: ins.reach ?? null,
+    likes: m.like_count ?? null,
+    comments: m.comments_count ?? null,
+    saves: ins.saved ?? null,
+    shares: ins.shares ?? null,
+    interactions: ins.total_interactions ?? null,
+  };
   items[m.id] = {
     id: m.id,
     date: ymd(Date.parse(m.timestamp)),
+    postedAt: m.timestamp,
     type: m.media_product_type === "REELS" ? "릴스" : m.media_type === "CAROUSEL_ALBUM" ? "캐러셀" : m.media_type === "VIDEO" ? "동영상" : "이미지",
     title: (m.caption ?? "").split("\n")[0].trim().slice(0, 60) || "(캡션 없음)",
     permalink: m.permalink,
@@ -156,6 +168,8 @@ for (const m of list.slice(0, 100)) {
     shares: ins.shares ?? null,
     views: ins.views ?? null,
     updatedAt: collectedAt,
+    // 같은 날 여러 번 수집하면 그날 첫 값을 유지 (09:30 기준 고정)
+    history: { ...(prevMedia[m.id]?.history ?? {}), [snapDay]: prevMedia[m.id]?.history?.[snapDay] ?? { at: collectedAt, ...now } },
   };
 }
 writeJson("media.json", { collectedAt, items });
