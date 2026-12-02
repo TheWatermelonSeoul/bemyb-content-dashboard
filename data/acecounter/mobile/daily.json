@@ -1160,5 +1160,12 @@
   "newVisits": 72,
   "returnVisits": 15,
   "pageviews": 130
+ },
+ "2026-12-01": {
+  "date": "2026-12-01",
+  "visits": 165,
+  "newVisits": 148,
+  "returnVisits": 17,
+  "pageviews": 226
  }
 }
