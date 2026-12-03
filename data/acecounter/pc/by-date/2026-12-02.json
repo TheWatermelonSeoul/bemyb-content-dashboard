@@ -1,0 +1,921 @@
+{
+ "date": "2026-12-02",
+ "collectedAt": "2026-12-03T00:32:11.389Z",
+ "pages": [
+  {
+   "url": "/435/index.cm",
+   "name": null,
+   "pageviews": 7
+  },
+  {
+   "url": "/438",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/438/index.cm",
+   "name": null,
+   "pageviews": 4
+  },
+  {
+   "url": "/447/index.cm",
+   "name": null,
+   "pageviews": 10
+  },
+  {
+   "url": "/Archive",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/about",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/backpg/login.cm",
+   "name": null,
+   "pageviews": 5
+  },
+  {
+   "url": "/brand2026",
+   "name": null,
+   "pageviews": 8
+  },
+  {
+   "url": "/brand2026/index.cm",
+   "name": null,
+   "pageviews": 14
+  },
+  {
+   "url": "/business",
+   "name": null,
+   "pageviews": 3
+  },
+  {
+   "url": "/campaign",
+   "name": null,
+   "pageviews": 3
+  },
+  {
+   "url": "/contents",
+   "name": null,
+   "pageviews": 70
+  },
+  {
+   "url": "/contents/index.cm",
+   "name": null,
+   "pageviews": 47
+  },
+  {
+   "url": "/contents/index.cm?idx=10402796",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=10470882",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=10709199",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=10956861",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=11334669",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=114767260",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=11751914",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=117872820",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=11799624",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=121217754",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=122618255",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=126212734",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=126216323",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=127471436",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=12788641",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=12950115",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=13132854",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=13143971",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=13163324",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=132655861",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=13268722",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=13516212",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=13544191",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=13668818",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=13774497",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=139047213",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=13950159",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=139737945",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=14236696",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=142851593",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=142855015",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=14473867",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=147770264",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=149021922",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=14986296",
+   "name": null,
+   "pageviews": 4
+  },
+  {
+   "url": "/contents/index.cm?idx=150561288",
+   "name": null,
+   "pageviews": 3
+  },
+  {
+   "url": "/contents/index.cm?idx=15173457",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=152253554",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=15236852",
+   "name": null,
+   "pageviews": 3
+  },
+  {
+   "url": "/contents/index.cm?idx=156110836",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=15623873",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=157381405",
+   "name": null,
+   "pageviews": 3
+  },
+  {
+   "url": "/contents/index.cm?idx=15868338",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=159421474",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=160524511",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=161191993",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=164130430",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=16418878",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=16565171",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=166191199",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=16629023",
+   "name": null,
+   "pageviews": 3
+  },
+  {
+   "url": "/contents/index.cm?idx=166659951",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=166820046",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=166973426",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=167174966",
+   "name": null,
+   "pageviews": 3
+  },
+  {
+   "url": "/contents/index.cm?idx=167792896",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=167969666",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=16838296",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=168472841",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=168639807",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=16891976",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=169044867",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=169172869",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=169351612",
+   "name": null,
+   "pageviews": 3
+  },
+  {
+   "url": "/contents/index.cm?idx=169453092",
+   "name": null,
+   "pageviews": 6
+  },
+  {
+   "url": "/contents/index.cm?idx=169695989",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=170154000",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=170249411",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=170878290",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=170905285",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=171376425",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=171422286",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=171627157",
+   "name": null,
+   "pageviews": 3
+  },
+  {
+   "url": "/contents/index.cm?idx=171843277",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=172036837",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=172262996",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=172403226",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=17251403",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=172557048",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=172876921",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=173037058",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=173070760",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=173643581",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=173885237",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=174660749",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=174901497",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=174938859",
+   "name": null,
+   "pageviews": 5
+  },
+  {
+   "url": "/contents/index.cm?idx=175076691",
+   "name": null,
+   "pageviews": 5
+  },
+  {
+   "url": "/contents/index.cm?idx=175198363",
+   "name": null,
+   "pageviews": 9
+  },
+  {
+   "url": "/contents/index.cm?idx=175217831",
+   "name": null,
+   "pageviews": 7
+  },
+  {
+   "url": "/contents/index.cm?idx=175295756",
+   "name": null,
+   "pageviews": 3
+  },
+  {
+   "url": "/contents/index.cm?idx=17533666",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=175337558",
+   "name": null,
+   "pageviews": 4
+  },
+  {
+   "url": "/contents/index.cm?idx=175415731",
+   "name": null,
+   "pageviews": 9
+  },
+  {
+   "url": "/contents/index.cm?idx=175549108",
+   "name": null,
+   "pageviews": 9
+  },
+  {
+   "url": "/contents/index.cm?idx=175703802",
+   "name": null,
+   "pageviews": 26
+  },
+  {
+   "url": "/contents/index.cm?idx=175916466",
+   "name": null,
+   "pageviews": 21
+  },
+  {
+   "url": "/contents/index.cm?idx=176127987",
+   "name": null,
+   "pageviews": 249
+  },
+  {
+   "url": "/contents/index.cm?idx=17765952",
+   "name": null,
+   "pageviews": 3
+  },
+  {
+   "url": "/contents/index.cm?idx=18113761",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=18319225",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=18423741",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=18988028",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=19172869",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=19254120",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=21809858",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=28283348",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=5601358",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=5601402",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=5601581",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=5601640",
+   "name": null,
+   "pageviews": 3
+  },
+  {
+   "url": "/contents/index.cm?idx=5602273",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=5602285",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=5602291",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=5602313",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=5602340",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=5602395",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=5618393",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=5618605",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=5647320",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=6096653",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=6281801",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=6507106",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=7373938",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=7800098",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=8060883",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=8562579",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=9193480",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=9265875",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/contents/index.cm?idx=93856055",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents/index.cm?idx=9844357",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents?idx=148382072",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents?idx=14905036",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents?idx=18988028",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/contents?idx=5989991",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/home",
+   "name": null,
+   "pageviews": 25
+  },
+  {
+   "url": "/index.cm",
+   "name": null,
+   "pageviews": 40
+  },
+  {
+   "url": "/join_complete.php",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/login",
+   "name": null,
+   "pageviews": 23
+  },
+  {
+   "url": "/new",
+   "name": null,
+   "pageviews": 16
+  },
+  {
+   "url": "/opensession",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/opensession/index.cm",
+   "name": null,
+   "pageviews": 4
+  },
+  {
+   "url": "/search",
+   "name": null,
+   "pageviews": 6
+  },
+  {
+   "url": "/session",
+   "name": null,
+   "pageviews": 22
+  },
+  {
+   "url": "/session/index.cm",
+   "name": null,
+   "pageviews": 51
+  },
+  {
+   "url": "/session_review/index.cm",
+   "name": null,
+   "pageviews": 6
+  },
+  {
+   "url": "/shop_payment/index.cm",
+   "name": null,
+   "pageviews": 1
+  },
+  {
+   "url": "/shop_view",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/shop_view/index.cm",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/site_join",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/site_join_pattern_choice",
+   "name": null,
+   "pageviews": 36
+  },
+  {
+   "url": "/site_join_type_choice",
+   "name": null,
+   "pageviews": 2
+  },
+  {
+   "url": "/writing",
+   "name": null,
+   "pageviews": 6
+  },
+  {
+   "url": "/writing/index.cm",
+   "name": null,
+   "pageviews": 14
+  }
+ ],
+ "sources": [
+  {
+   "source": "SNS",
+   "visits": 4
+  },
+  {
+   "source": "검색엔진(키워드광고제외)",
+   "visits": 56
+  },
+  {
+   "source": "내부유입",
+   "visits": 100
+  },
+  {
+   "source": "외부도메인(검색엔진제외)",
+   "visits": 19
+  },
+  {
+   "source": "직접유입",
+   "visits": 383
+  }
+ ],
+ "domains": [
+  {
+   "domain": "google.co.kr",
+   "visits": 2
+  },
+  {
+   "domain": "google.com",
+   "visits": 40
+  },
+  {
+   "domain": "event-us.kr",
+   "visits": 2
+  },
+  {
+   "domain": "facebook.com",
+   "visits": 3
+  },
+  {
+   "domain": "kakao.com",
+   "visits": 7
+  },
+  {
+   "domain": "imweb.me",
+   "visits": 2
+  },
+  {
+   "domain": "instagram.com",
+   "visits": 1
+  },
+  {
+   "domain": "naver.com",
+   "visits": 17
+  },
+  {
+   "domain": "navercorp.com",
+   "visits": 1
+  },
+  {
+   "domain": "surfit.io",
+   "visits": 1
+  },
+  {
+   "domain": "perplexity.ai",
+   "visits": 2
+  },
+  {
+   "domain": "wikipedia.org",
+   "visits": 1
+  },
+  {
+   "domain": "내부유입",
+   "visits": 100
+  },
+  {
+   "domain": "직접유입",
+   "visits": 383
+  }
+ ]
+}
