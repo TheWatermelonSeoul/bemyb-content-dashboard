@@ -7,7 +7,8 @@
  *   npm run ace:collect -- --force          이미 받은 날짜도 다시 수집
  *   npm run ace:collect -- --site mobile    PC(pc)·모바일(mobile) 중 하나만 수집
  *
- * - 비밀번호는 저장하지 않는다. 로그인 세션(쿠키)만 .secrets/ 에 저장한다.
+ * - 비밀번호는 저장하지 않는다. 로그인 상태는 실제 크롬 프로필 폴더를 그대로 .secrets/ 에 유지해 저장한다
+ *   (쿠키 몇 개만 내보내는 방식보다 세션이 오래 간다).
  * - 에이스카운터 화면의 '리포트저장 > 엑셀' 기능과 같은 주소를 호출한다.
  * - 요청 사이에 간격을 두어 서버에 부담을 주지 않는다.
  */
@@ -19,7 +20,7 @@ import path from "node:path";
 if (process.argv[2] === "collect") setTimeout(() => { console.error("시간 초과로 종료합니다."); process.exit(3); }, 20 * 60 * 1000).unref();
 
 const ROOT = process.cwd();
-const STATE = path.join(ROOT, ".secrets", "acecounter-state.json");
+const PROFILE_DIR = path.join(ROOT, ".secrets", "acecounter-profile");
 const OUT = path.join(ROOT, "data", "acecounter");
 const BASE = "https://www.acecounter.com";
 // 에이스카운터에 등록된 두 서비스: PC 와 모바일
@@ -53,21 +54,21 @@ function daysBetween(from, to) {
   return out;
 }
 
-async function launch(headless) {
-  // Chrome을 먼저 쓰고, 없으면 Edge, 그것도 없으면 Playwright 기본 브라우저
+async function launchCtx(headless) {
+  // Chrome을 먼저 쓰고, 없으면 Edge, 그것도 없으면 Playwright 기본 브라우저 — 영구 프로필 폴더를 그대로 사용
+  fs.mkdirSync(PROFILE_DIR, { recursive: true });
   for (const channel of ["chrome", "msedge"]) {
     try {
-      return await chromium.launch({ channel, headless });
+      return await chromium.launchPersistentContext(PROFILE_DIR, { channel, headless });
     } catch {}
   }
-  return await chromium.launch({ headless });
+  return await chromium.launchPersistentContext(PROFILE_DIR, { headless });
 }
+const hasProfile = () => fs.existsSync(PROFILE_DIR) && fs.readdirSync(PROFILE_DIR).length > 0;
 
 /* ---------------- login ---------------- */
 async function login() {
-  fs.mkdirSync(path.dirname(STATE), { recursive: true });
-  const browser = await launch(false);
-  const ctx = await browser.newContext();
+  const ctx = await launchCtx(false);
   const page = await ctx.newPage();
   await page.goto(`${BASE}/www2/login/login.amz?gotype=go_target&turl=${encodeURIComponent(`${BASE}/stat/my/my_notice.amz`)}`);
   console.log("열린 브라우저에서 에이스카운터에 직접 로그인하세요. 로그인 후 창은 자동으로 닫힙니다. (최대 10분 대기)");
@@ -76,9 +77,8 @@ async function login() {
     timeout: 10 * 60 * 1000,
   });
   await page.waitForLoadState("domcontentloaded");
-  await ctx.storageState({ path: STATE });
-  console.log("로그인 세션을 저장했습니다:", path.relative(ROOT, STATE));
-  await browser.close();
+  console.log("로그인 상태를 저장했습니다 (브라우저 프로필):", path.relative(ROOT, PROFILE_DIR));
+  await ctx.close();
 }
 
 /* ---------------- parse (브라우저 안에서 실행) ---------------- */
@@ -206,8 +206,8 @@ function writeJson(file, data) {
 }
 
 async function collect() {
-  if (!fs.existsSync(STATE)) {
-    console.error("로그인 세션이 없습니다. 먼저 `npm run ace:login` 을 실행하세요.");
+  if (!hasProfile()) {
+    console.error("로그인 기록이 없습니다. 먼저 `npm run ace:login` 을 실행하세요.");
     process.exit(1);
   }
   const yesterday = addDays(ymd(kstToday()), -1);
@@ -231,8 +231,7 @@ async function collect() {
   }
   console.log(`수집 기간: ${from} ~ ${to} · 대상: ${sites.map((s) => s.label).join(", ")}`);
 
-  const browser = await launch(true);
-  const ctx = await browser.newContext({ storageState: STATE });
+  const ctx = await launchCtx(true);
   const page = await ctx.newPage();
   const parser = await ctx.newPage(); // 파싱 전용 빈 페이지 (사이트 스크립트 영향 없음)
   await parser.goto("about:blank");
@@ -316,7 +315,7 @@ async function collect() {
     }
     if (runLog.failed.includes("SESSION_EXPIRED")) break;
   }
-  await browser.close();
+  await ctx.close();
   console.log(failed ? "일부 실패 — data/acecounter/sync_runs.json 확인" : "수집 완료");
   process.exit(failed ? 1 : 0);
 }

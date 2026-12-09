@@ -1,8 +1,12 @@
 /**
  * 카카오톡 채널 통계 자동 수집 (Playwright) — 회사 휴대전화 인증이 가능해진 뒤 사용
- *   npm run kakao:login     최초 1회: 열린 창에서 직접 카카오 로그인(휴대전화 인증 포함) → 세션 저장
+ *   npm run kakao:login     최초 1회: 열린 창에서 직접 카카오 로그인(휴대전화 인증 포함) → 로그인 상태 저장
  *   npm run kakao:collect   최근 14일 친구 통계 + 최근 2개월 메시지 통계 수집
  * 파트너센터 인사이트 화면이 쓰는 주소를 같은 방식으로 호출한다. 비밀번호는 저장하지 않는다.
+ *
+ * 로그인 상태는 쿠키 몇 개를 내보내는 방식(storageState) 대신, 실제 크롬 프로필 폴더를 그대로
+ * .secrets/kakao-profile 에 유지하는 방식으로 저장한다 — 로그인 유지에 필요한 모든 저장소
+ * (쿠키·로컬스토리지·IndexedDB 등)가 그대로 남아 세션이 쿠키 스냅샷보다 오래 간다.
  */
 import { chromium } from "playwright";
 import fs from "node:fs";
@@ -12,21 +16,22 @@ import path from "node:path";
 if (process.argv[2] === "collect") setTimeout(() => { console.error("시간 초과로 종료합니다."); process.exit(3); }, 10 * 60 * 1000).unref();
 
 const ROOT = process.cwd();
-const STATE = path.join(ROOT, ".secrets", "kakao-state.json");
+const PROFILE_DIR = path.join(ROOT, ".secrets", "kakao-profile");
 const OUT = path.join(ROOT, "data", "kakao");
 const SPACE = process.env.KAKAO_SPACE_ID || "10285427";
 const PROFILE = process.env.KAKAO_PROFILE_ID || "_xlZxlQT";
 const REPORT_URL = `https://business.kakao.com/space/${SPACE}/channel/${PROFILE}/statistics/reports`;
 const mode = process.argv[2];
 
-// Chrome을 먼저 쓰고, 없으면 Edge, 그것도 없으면 Playwright 기본 브라우저
-async function launch(headless) {
+// Chrome을 먼저 쓰고, 없으면 Edge, 그것도 없으면 Playwright 기본 브라우저 — 영구 프로필 폴더를 그대로 사용
+async function launchCtx(headless) {
+  fs.mkdirSync(PROFILE_DIR, { recursive: true });
   for (const channel of ["chrome", "msedge"]) {
     try {
-      return await chromium.launch({ channel, headless });
+      return await chromium.launchPersistentContext(PROFILE_DIR, { channel, headless });
     } catch {}
   }
-  return await chromium.launch({ headless });
+  return await chromium.launchPersistentContext(PROFILE_DIR, { headless });
 }
 const read = (f, d) => {
   try {
@@ -35,31 +40,28 @@ const read = (f, d) => {
     return d;
   }
 };
+const hasProfile = () => fs.existsSync(PROFILE_DIR) && fs.readdirSync(PROFILE_DIR).length > 0;
 
 if (mode === "login") {
-  fs.mkdirSync(path.dirname(STATE), { recursive: true });
-  const browser = await launch(false);
-  const ctx = await browser.newContext();
+  const ctx = await launchCtx(false);
   const page = await ctx.newPage();
   await page.goto(REPORT_URL);
   console.log("열린 창에서 카카오 계정으로 직접 로그인하세요. (최대 10분 대기)");
   await page.waitForURL((u) => u.hostname === "business.kakao.com" && u.pathname.includes("/statistics"), { timeout: 10 * 60 * 1000 });
-  await ctx.storageState({ path: STATE });
-  console.log("로그인 세션을 저장했습니다:", path.relative(ROOT, STATE));
-  await browser.close();
+  console.log("로그인 상태를 저장했습니다 (브라우저 프로필):", path.relative(ROOT, PROFILE_DIR));
+  await ctx.close();
 } else if (mode === "collect") {
-  if (!fs.existsSync(STATE)) {
-    console.error("로그인 세션이 없습니다. 먼저 `npm run kakao:login` 을 실행하세요.");
+  if (!hasProfile()) {
+    console.error("로그인 기록이 없습니다. 먼저 `npm run kakao:login` 을 실행하세요.");
     process.exit(1);
   }
-  const browser = await launch(true);
-  const ctx = await browser.newContext({ storageState: STATE });
+  const ctx = await launchCtx(true);
   const page = await ctx.newPage();
   await page.goto(REPORT_URL);
   await page.waitForLoadState("networkidle").catch(() => {});
   if (!page.url().startsWith("https://business.kakao.com")) {
     console.error("로그인 세션이 만료됐습니다. `npm run kakao:login` 을 다시 실행하세요.");
-    await browser.close();
+    await ctx.close();
     process.exit(2);
   }
   const data = await page.evaluate(async (profile) => {
@@ -97,7 +99,7 @@ if (mode === "login") {
   fs.writeFileSync(path.join(OUT, "messages.json"), JSON.stringify(messages, null, 1));
   fs.writeFileSync(path.join(OUT, "meta.json"), JSON.stringify({ importedAt: new Date().toISOString(), source: "kakao:collect" }, null, 1));
   console.log(`수집 완료: 친구 ${data.friends.length}일 · 메시지 ${data.messages.length}건`);
-  await browser.close();
+  await ctx.close();
 } else {
   console.log("사용법: npm run kakao:login | npm run kakao:collect");
 }
