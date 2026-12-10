@@ -3508,5 +3508,35 @@
   "date": "2026-12-01",
   "friendCount": 11000,
   "friendAdd": 0
+ },
+ "2026-12-09": {
+  "date": "2026-12-09",
+  "friendCount": 10969,
+  "friendAdd": 1
+ },
+ "2026-12-08": {
+  "date": "2026-12-08",
+  "friendCount": 10985,
+  "friendAdd": 5
+ },
+ "2026-12-07": {
+  "date": "2026-12-07",
+  "friendCount": 10999,
+  "friendAdd": 2
+ },
+ "2026-12-06": {
+  "date": "2026-12-06",
+  "friendCount": 10997,
+  "friendAdd": 1
+ },
+ "2026-12-05": {
+  "date": "2026-12-05",
+  "friendCount": 10998,
+  "friendAdd": 0
+ },
+ "2026-12-04": {
+  "date": "2026-12-04",
+  "friendCount": 10999,
+  "friendAdd": 1
  }
 }
