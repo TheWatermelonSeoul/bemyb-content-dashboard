@@ -749,5 +749,16 @@
    "SESSION_EXPIRED"
   ],
   "finishedAt": "2026-12-10T00:31:19.112Z"
+ },
+ {
+  "site": "pc",
+  "startedAt": "2026-12-11T00:31:31.240Z",
+  "from": "2026-12-03",
+  "to": "2026-12-10",
+  "ok": [],
+  "failed": [
+   "SESSION_EXPIRED"
+  ],
+  "finishedAt": "2026-12-11T00:31:32.295Z"
  }
 ]
