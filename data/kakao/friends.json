@@ -3543,5 +3543,25 @@
   "date": "2026-12-10",
   "friendCount": 10972,
   "friendAdd": 4
+ },
+ "2026-12-14": {
+  "date": "2026-12-14",
+  "friendCount": 10963,
+  "friendAdd": 0
+ },
+ "2026-12-13": {
+  "date": "2026-12-13",
+  "friendCount": 10970,
+  "friendAdd": 0
+ },
+ "2026-12-12": {
+  "date": "2026-12-12",
+  "friendCount": 10972,
+  "friendAdd": 1
+ },
+ "2026-12-11": {
+  "date": "2026-12-11",
+  "friendCount": 10971,
+  "friendAdd": 1
  }
 }

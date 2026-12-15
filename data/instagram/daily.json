@@ -717,7 +717,7 @@
   "accounts_engaged": 41,
   "total_interactions": 46,
   "views": 10763,
-  "follower_count": 0
+  "follower_count": 9
  },
  "2026-12-10": {
   "date": "2026-12-10",
@@ -726,6 +726,46 @@
   "website_clicks": 0,
   "accounts_engaged": 17,
   "total_interactions": 43,
-  "views": 4864
+  "views": 4864,
+  "follower_count": 13
+ },
+ "2026-12-11": {
+  "date": "2026-12-11",
+  "reach": 4275,
+  "profile_views": 28,
+  "website_clicks": 2,
+  "accounts_engaged": 14,
+  "total_interactions": 15,
+  "views": 2210,
+  "follower_count": 9
+ },
+ "2026-12-12": {
+  "date": "2026-12-12",
+  "reach": 4267,
+  "profile_views": 26,
+  "website_clicks": 2,
+  "accounts_engaged": 21,
+  "total_interactions": 22,
+  "views": 1664,
+  "follower_count": 5
+ },
+ "2026-12-13": {
+  "date": "2026-12-13",
+  "reach": 411,
+  "profile_views": 29,
+  "website_clicks": 1,
+  "accounts_engaged": 19,
+  "total_interactions": 23,
+  "views": 912,
+  "follower_count": 0
+ },
+ "2026-12-14": {
+  "date": "2026-12-14",
+  "reach": 709,
+  "profile_views": 27,
+  "website_clicks": 0,
+  "accounts_engaged": 27,
+  "total_interactions": 30,
+  "views": 1550
  }
 }
