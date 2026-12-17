@@ -1,5 +1,5 @@
 {
- "collectedAt": "2026-12-16T00:41:39.211Z",
+ "collectedAt": "2026-12-17T00:41:19.875Z",
  "items": {
   "18117745580610287": {
    "id": "18117745580610287",
@@ -14,7 +14,7 @@
    "saves": 3,
    "shares": 1,
    "views": 2218,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -135,6 +135,16 @@
      "saves": 3,
      "shares": 1,
      "interactions": 18
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 2218,
+     "reach": 1202,
+     "likes": 14,
+     "comments": 0,
+     "saves": 3,
+     "shares": 1,
+     "interactions": 18
     }
    }
   },
@@ -151,7 +161,7 @@
    "saves": 5,
    "shares": 0,
    "views": 1580,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -272,6 +282,16 @@
      "saves": 5,
      "shares": 0,
      "interactions": 28
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1580,
+     "reach": 731,
+     "likes": 23,
+     "comments": 0,
+     "saves": 5,
+     "shares": 0,
+     "interactions": 28
     }
    }
   },
@@ -288,7 +308,7 @@
    "saves": 5,
    "shares": 0,
    "views": 933,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -409,6 +429,16 @@
      "saves": 5,
      "shares": 0,
      "interactions": 14
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 933,
+     "reach": 484,
+     "likes": 8,
+     "comments": 1,
+     "saves": 5,
+     "shares": 0,
+     "interactions": 14
     }
    }
   },
@@ -425,7 +455,7 @@
    "saves": 7,
    "shares": 1,
    "views": 2347,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -546,6 +576,16 @@
      "saves": 7,
      "shares": 1,
      "interactions": 28
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 2347,
+     "reach": 1211,
+     "likes": 20,
+     "comments": 0,
+     "saves": 7,
+     "shares": 1,
+     "interactions": 28
     }
    }
   },
@@ -562,7 +602,7 @@
    "saves": 5,
    "shares": 3,
    "views": 2241,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -683,6 +723,16 @@
      "saves": 5,
      "shares": 3,
      "interactions": 21
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 2241,
+     "reach": 1021,
+     "likes": 11,
+     "comments": 1,
+     "saves": 5,
+     "shares": 3,
+     "interactions": 21
     }
    }
   },
@@ -699,7 +749,7 @@
    "saves": 3,
    "shares": 0,
    "views": 1044,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -820,6 +870,16 @@
      "saves": 3,
      "shares": 0,
      "interactions": 8
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1044,
+     "reach": 500,
+     "likes": 4,
+     "comments": 1,
+     "saves": 3,
+     "shares": 0,
+     "interactions": 8
     }
    }
   },
@@ -835,8 +895,8 @@
    "reach": 17765,
    "saves": 43,
    "shares": 23,
-   "views": 49870,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 49876,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -957,6 +1017,16 @@
      "saves": 43,
      "shares": 23,
      "interactions": 193
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 49876,
+     "reach": 17765,
+     "likes": 125,
+     "comments": 0,
+     "saves": 43,
+     "shares": 23,
+     "interactions": 193
     }
    }
   },
@@ -973,7 +1043,7 @@
    "saves": 7,
    "shares": 1,
    "views": 4296,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -1094,6 +1164,16 @@
      "saves": 7,
      "shares": 1,
      "interactions": 27
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 4296,
+     "reach": 1801,
+     "likes": 18,
+     "comments": 0,
+     "saves": 7,
+     "shares": 1,
+     "interactions": 27
     }
    }
   },
@@ -1110,7 +1190,7 @@
    "saves": 3,
    "shares": 1,
    "views": 1626,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -1231,6 +1311,16 @@
      "saves": 3,
      "shares": 1,
      "interactions": 11
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1626,
+     "reach": 750,
+     "likes": 6,
+     "comments": 1,
+     "saves": 3,
+     "shares": 1,
+     "interactions": 11
     }
    }
   },
@@ -1247,7 +1337,7 @@
    "saves": 9,
    "shares": 6,
    "views": 2171,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -1368,6 +1458,16 @@
      "saves": 9,
      "shares": 6,
      "interactions": 36
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 2171,
+     "reach": 835,
+     "likes": 19,
+     "comments": 1,
+     "saves": 9,
+     "shares": 6,
+     "interactions": 36
     }
    }
   },
@@ -1378,13 +1478,13 @@
    "type": "캐러셀",
    "title": "KFC 코리아(@kfc_korea)가 마블 스튜디오의 영화 <어벤져스: 둠스데이>와 협업해 KFC 건대입구역",
    "permalink": "https://www.instagram.com/p/Df1P7S5mk7d/",
-   "likes": 38,
+   "likes": 39,
    "comments": 0,
    "reach": 4196,
-   "saves": 12,
+   "saves": 13,
    "shares": 46,
-   "views": 6362,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 6375,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -1505,6 +1605,16 @@
      "saves": 12,
      "shares": 46,
      "interactions": 97
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 6375,
+     "reach": 4196,
+     "likes": 39,
+     "comments": 0,
+     "saves": 13,
+     "shares": 46,
+     "interactions": 99
     }
    }
   },
@@ -1520,8 +1630,8 @@
    "reach": 583,
    "saves": 6,
    "shares": 0,
-   "views": 1210,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 1211,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -1642,6 +1752,16 @@
      "saves": 6,
      "shares": 0,
      "interactions": 12
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1211,
+     "reach": 583,
+     "likes": 6,
+     "comments": 0,
+     "saves": 6,
+     "shares": 0,
+     "interactions": 12
     }
    }
   },
@@ -1658,7 +1778,7 @@
    "saves": 85,
    "shares": 40,
    "views": 10330,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -1779,6 +1899,16 @@
      "saves": 85,
      "shares": 40,
      "interactions": 275
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 10330,
+     "reach": 5994,
+     "likes": 145,
+     "comments": 1,
+     "saves": 85,
+     "shares": 40,
+     "interactions": 275
     }
    }
   },
@@ -1794,8 +1924,8 @@
    "reach": 832,
    "saves": 4,
    "shares": 2,
-   "views": 1912,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 1913,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -1916,6 +2046,16 @@
      "saves": 4,
      "shares": 2,
      "interactions": 23
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1913,
+     "reach": 832,
+     "likes": 16,
+     "comments": 1,
+     "saves": 4,
+     "shares": 2,
+     "interactions": 23
     }
    }
   },
@@ -1932,7 +2072,7 @@
    "saves": 2,
    "shares": 1,
    "views": 1400,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -2053,6 +2193,16 @@
      "saves": 2,
      "shares": 1,
      "interactions": 15
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1400,
+     "reach": 647,
+     "likes": 12,
+     "comments": 0,
+     "saves": 2,
+     "shares": 1,
+     "interactions": 15
     }
    }
   },
@@ -2069,7 +2219,7 @@
    "saves": 11,
    "shares": 0,
    "views": 2779,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -2190,6 +2340,16 @@
      "saves": 11,
      "shares": 0,
      "interactions": 49
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 2779,
+     "reach": 1454,
+     "likes": 33,
+     "comments": 4,
+     "saves": 11,
+     "shares": 0,
+     "interactions": 49
     }
    }
   },
@@ -2206,7 +2366,7 @@
    "saves": 10,
    "shares": 1,
    "views": 2442,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -2327,6 +2487,16 @@
      "saves": 10,
      "shares": 1,
      "interactions": 51
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 2442,
+     "reach": 1011,
+     "likes": 38,
+     "comments": 1,
+     "saves": 10,
+     "shares": 1,
+     "interactions": 51
     }
    }
   },
@@ -2343,7 +2513,7 @@
    "saves": 6,
    "shares": 1,
    "views": 1798,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -2464,6 +2634,16 @@
      "saves": 6,
      "shares": 1,
      "interactions": 19
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1798,
+     "reach": 992,
+     "likes": 12,
+     "comments": 0,
+     "saves": 6,
+     "shares": 1,
+     "interactions": 19
     }
    }
   },
@@ -2480,7 +2660,7 @@
    "saves": 8,
    "shares": 0,
    "views": 1426,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -2601,6 +2781,16 @@
      "saves": 8,
      "shares": 0,
      "interactions": 20
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1426,
+     "reach": 743,
+     "likes": 11,
+     "comments": 1,
+     "saves": 8,
+     "shares": 0,
+     "interactions": 20
     }
    }
   },
@@ -2617,7 +2807,7 @@
    "saves": 1,
    "shares": 1,
    "views": 709,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -2738,6 +2928,16 @@
      "saves": 1,
      "shares": 1,
      "interactions": 9
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 709,
+     "reach": 346,
+     "likes": 7,
+     "comments": 0,
+     "saves": 1,
+     "shares": 1,
+     "interactions": 9
     }
    }
   },
@@ -2754,7 +2954,7 @@
    "saves": 7,
    "shares": 0,
    "views": 1828,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -2875,6 +3075,16 @@
      "saves": 7,
      "shares": 0,
      "interactions": 28
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1828,
+     "reach": 879,
+     "likes": 21,
+     "comments": 0,
+     "saves": 7,
+     "shares": 0,
+     "interactions": 28
     }
    }
   },
@@ -2890,8 +3100,8 @@
    "reach": 751,
    "saves": 0,
    "shares": 1,
-   "views": 1736,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 1738,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -3012,6 +3222,16 @@
      "saves": 0,
      "shares": 1,
      "interactions": 18
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1738,
+     "reach": 751,
+     "likes": 15,
+     "comments": 1,
+     "saves": 0,
+     "shares": 1,
+     "interactions": 18
     }
    }
   },
@@ -3028,7 +3248,7 @@
    "saves": 5,
    "shares": 2,
    "views": 1268,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -3149,6 +3369,16 @@
      "saves": 5,
      "shares": 2,
      "interactions": 22
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1268,
+     "reach": 600,
+     "likes": 15,
+     "comments": 0,
+     "saves": 5,
+     "shares": 2,
+     "interactions": 22
     }
    }
   },
@@ -3165,7 +3395,7 @@
    "saves": 5,
    "shares": 3,
    "views": 2161,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -3286,6 +3516,16 @@
      "saves": 5,
      "shares": 3,
      "interactions": 31
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 2161,
+     "reach": 1061,
+     "likes": 21,
+     "comments": 1,
+     "saves": 5,
+     "shares": 3,
+     "interactions": 31
     }
    }
   },
@@ -3302,7 +3542,7 @@
    "saves": 5,
    "shares": 0,
    "views": 1191,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -3423,6 +3663,16 @@
      "saves": 5,
      "shares": 0,
      "interactions": 15
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1191,
+     "reach": 526,
+     "likes": 8,
+     "comments": 1,
+     "saves": 5,
+     "shares": 0,
+     "interactions": 15
     }
    }
   },
@@ -3439,7 +3689,7 @@
    "saves": 9,
    "shares": 0,
    "views": 1536,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -3560,6 +3810,16 @@
      "saves": 9,
      "shares": 0,
      "interactions": 30
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1536,
+     "reach": 667,
+     "likes": 20,
+     "comments": 0,
+     "saves": 9,
+     "shares": 0,
+     "interactions": 30
     }
    }
   },
@@ -3576,7 +3836,7 @@
    "saves": 5,
    "shares": 3,
    "views": 1883,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -3697,6 +3957,16 @@
      "saves": 5,
      "shares": 3,
      "interactions": 22
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1883,
+     "reach": 682,
+     "likes": 13,
+     "comments": 1,
+     "saves": 5,
+     "shares": 3,
+     "interactions": 22
     }
    }
   },
@@ -3713,7 +3983,7 @@
    "saves": 1,
    "shares": 0,
    "views": 1105,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -3834,6 +4104,16 @@
      "saves": 1,
      "shares": 0,
      "interactions": 7
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1105,
+     "reach": 529,
+     "likes": 6,
+     "comments": 0,
+     "saves": 1,
+     "shares": 0,
+     "interactions": 7
     }
    }
   },
@@ -3850,7 +4130,7 @@
    "saves": 2,
    "shares": 0,
    "views": 1186,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -3971,6 +4251,16 @@
      "saves": 2,
      "shares": 0,
      "interactions": 16
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1186,
+     "reach": 550,
+     "likes": 13,
+     "comments": 0,
+     "saves": 2,
+     "shares": 0,
+     "interactions": 16
     }
    }
   },
@@ -3986,8 +4276,8 @@
    "reach": 692,
    "saves": 4,
    "shares": 0,
-   "views": 1597,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 1598,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -4108,6 +4398,16 @@
      "saves": 4,
      "shares": 0,
      "interactions": 19
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1598,
+     "reach": 692,
+     "likes": 15,
+     "comments": 0,
+     "saves": 4,
+     "shares": 0,
+     "interactions": 19
     }
    }
   },
@@ -4124,7 +4424,7 @@
    "saves": 3,
    "shares": 2,
    "views": 1575,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -4245,6 +4545,16 @@
      "saves": 3,
      "shares": 2,
      "interactions": 25
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1575,
+     "reach": 788,
+     "likes": 20,
+     "comments": 0,
+     "saves": 3,
+     "shares": 2,
+     "interactions": 25
     }
    }
   },
@@ -4257,11 +4567,11 @@
    "permalink": "https://www.instagram.com/p/De8SZnBmI0q/",
    "likes": 60,
    "comments": 1,
-   "reach": 2491,
+   "reach": 2494,
    "saves": 38,
    "shares": 4,
-   "views": 5455,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 5459,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -4382,6 +4692,16 @@
      "saves": 38,
      "shares": 4,
      "interactions": 106
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 5459,
+     "reach": 2494,
+     "likes": 60,
+     "comments": 1,
+     "saves": 38,
+     "shares": 4,
+     "interactions": 106
     }
    }
   },
@@ -4398,7 +4718,7 @@
    "saves": 18,
    "shares": 41,
    "views": 10220,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -4519,6 +4839,16 @@
      "saves": 18,
      "shares": 41,
      "interactions": 141
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 10220,
+     "reach": 5437,
+     "likes": 82,
+     "comments": 0,
+     "saves": 18,
+     "shares": 41,
+     "interactions": 141
     }
    }
   },
@@ -4535,7 +4865,7 @@
    "saves": 2,
    "shares": 0,
    "views": 1217,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -4656,6 +4986,16 @@
      "saves": 2,
      "shares": 0,
      "interactions": 19
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1217,
+     "reach": 569,
+     "likes": 15,
+     "comments": 1,
+     "saves": 2,
+     "shares": 0,
+     "interactions": 19
     }
    }
   },
@@ -4671,8 +5011,8 @@
    "reach": 1595,
    "saves": 21,
    "shares": 1,
-   "views": 4446,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 4447,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -4793,6 +5133,16 @@
      "saves": 21,
      "shares": 1,
      "interactions": 40
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 4447,
+     "reach": 1595,
+     "likes": 18,
+     "comments": 0,
+     "saves": 21,
+     "shares": 1,
+     "interactions": 40
     }
    }
   },
@@ -4809,7 +5159,7 @@
    "saves": 36,
    "shares": 8,
    "views": 3910,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -4930,6 +5280,16 @@
      "saves": 36,
      "shares": 8,
      "interactions": 76
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 3910,
+     "reach": 1779,
+     "likes": 28,
+     "comments": 1,
+     "saves": 36,
+     "shares": 8,
+     "interactions": 76
     }
    }
   },
@@ -4946,7 +5306,7 @@
    "saves": 1,
    "shares": 2,
    "views": 1555,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -5067,6 +5427,16 @@
      "saves": 1,
      "shares": 2,
      "interactions": 15
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1555,
+     "reach": 733,
+     "likes": 12,
+     "comments": 0,
+     "saves": 1,
+     "shares": 2,
+     "interactions": 15
     }
    }
   },
@@ -5083,7 +5453,7 @@
    "saves": 2,
    "shares": 0,
    "views": 1368,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -5197,6 +5567,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 1368,
+     "reach": 737,
+     "likes": 9,
+     "comments": 0,
+     "saves": 2,
+     "shares": 0,
+     "interactions": 11
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 1368,
      "reach": 737,
      "likes": 9,
@@ -5220,7 +5600,7 @@
    "saves": 7,
    "shares": 3,
    "views": 1411,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -5334,6 +5714,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 1411,
+     "reach": 617,
+     "likes": 23,
+     "comments": 0,
+     "saves": 7,
+     "shares": 3,
+     "interactions": 33
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 1411,
      "reach": 617,
      "likes": 23,
@@ -5357,7 +5747,7 @@
    "saves": 2,
    "shares": 1,
    "views": 2494,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -5471,6 +5861,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 2494,
+     "reach": 1358,
+     "likes": 12,
+     "comments": 0,
+     "saves": 2,
+     "shares": 1,
+     "interactions": 15
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 2494,
      "reach": 1358,
      "likes": 12,
@@ -5494,7 +5894,7 @@
    "saves": 3,
    "shares": 2,
    "views": 1865,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -5615,6 +6015,16 @@
      "saves": 3,
      "shares": 2,
      "interactions": 14
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1865,
+     "reach": 692,
+     "likes": 8,
+     "comments": 1,
+     "saves": 3,
+     "shares": 2,
+     "interactions": 14
     }
    }
   },
@@ -5631,7 +6041,7 @@
    "saves": 5,
    "shares": 0,
    "views": 1935,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -5752,6 +6162,16 @@
      "saves": 5,
      "shares": 0,
      "interactions": 18
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1935,
+     "reach": 948,
+     "likes": 13,
+     "comments": 0,
+     "saves": 5,
+     "shares": 0,
+     "interactions": 18
     }
    }
   },
@@ -5768,7 +6188,7 @@
    "saves": 6,
    "shares": 3,
    "views": 1966,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -5889,6 +6309,16 @@
      "saves": 6,
      "shares": 3,
      "interactions": 29
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1966,
+     "reach": 996,
+     "likes": 19,
+     "comments": 1,
+     "saves": 6,
+     "shares": 3,
+     "interactions": 29
     }
    }
   },
@@ -5905,7 +6335,7 @@
    "saves": 27,
    "shares": 22,
    "views": 7471,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -6026,6 +6456,16 @@
      "saves": 27,
      "shares": 22,
      "interactions": 148
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 7471,
+     "reach": 4112,
+     "likes": 96,
+     "comments": 0,
+     "saves": 27,
+     "shares": 22,
+     "interactions": 148
     }
    }
   },
@@ -6042,7 +6482,7 @@
    "saves": 21,
    "shares": 3,
    "views": 1734,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -6163,6 +6603,16 @@
      "saves": 21,
      "shares": 3,
      "interactions": 40
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1734,
+     "reach": 826,
+     "likes": 13,
+     "comments": 1,
+     "saves": 21,
+     "shares": 3,
+     "interactions": 40
     }
    }
   },
@@ -6179,7 +6629,7 @@
    "saves": 6,
    "shares": 4,
    "views": 1997,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -6300,6 +6750,16 @@
      "saves": 6,
      "shares": 4,
      "interactions": 25
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1997,
+     "reach": 974,
+     "likes": 12,
+     "comments": 2,
+     "saves": 6,
+     "shares": 4,
+     "interactions": 25
     }
    }
   },
@@ -6316,7 +6776,7 @@
    "saves": 2,
    "shares": 6,
    "views": 3200,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -6437,6 +6897,16 @@
      "saves": 2,
      "shares": 6,
      "interactions": 28
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 3200,
+     "reach": 1646,
+     "likes": 20,
+     "comments": 0,
+     "saves": 2,
+     "shares": 6,
+     "interactions": 28
     }
    }
   },
@@ -6449,11 +6919,11 @@
    "permalink": "https://www.instagram.com/p/DeaqAHrD9fZ/",
    "likes": 14,
    "comments": 0,
-   "reach": 1115,
+   "reach": 1117,
    "saves": 6,
    "shares": 2,
    "views": 2200,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -6574,6 +7044,16 @@
      "saves": 6,
      "shares": 2,
      "interactions": 23
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 2200,
+     "reach": 1117,
+     "likes": 14,
+     "comments": 0,
+     "saves": 6,
+     "shares": 2,
+     "interactions": 23
     }
    }
   },
@@ -6590,7 +7070,7 @@
    "saves": 108,
    "shares": 10,
    "views": 7217,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -6711,6 +7191,16 @@
      "saves": 108,
      "shares": 10,
      "interactions": 179
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 7217,
+     "reach": 3583,
+     "likes": 60,
+     "comments": 0,
+     "saves": 108,
+     "shares": 10,
+     "interactions": 179
     }
    }
   },
@@ -6727,7 +7217,7 @@
    "saves": 7,
    "shares": 0,
    "views": 3488,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -6841,6 +7331,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 3488,
+     "reach": 1847,
+     "likes": 13,
+     "comments": 0,
+     "saves": 7,
+     "shares": 0,
+     "interactions": 20
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 3488,
      "reach": 1847,
      "likes": 13,
@@ -6864,7 +7364,7 @@
    "saves": 4,
    "shares": 2,
    "views": 1785,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -6978,6 +7478,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 1785,
+     "reach": 804,
+     "likes": 13,
+     "comments": 1,
+     "saves": 4,
+     "shares": 2,
+     "interactions": 22
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 1785,
      "reach": 804,
      "likes": 13,
@@ -7001,7 +7511,7 @@
    "saves": 8,
    "shares": 1,
    "views": 2243,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -7115,6 +7625,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 2243,
+     "reach": 920,
+     "likes": 16,
+     "comments": 12,
+     "saves": 8,
+     "shares": 1,
+     "interactions": 37
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 2243,
      "reach": 920,
      "likes": 16,
@@ -7138,7 +7658,7 @@
    "saves": 3,
    "shares": 4,
    "views": 2359,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -7252,6 +7772,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 2359,
+     "reach": 1264,
+     "likes": 16,
+     "comments": 0,
+     "saves": 3,
+     "shares": 4,
+     "interactions": 24
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 2359,
      "reach": 1264,
      "likes": 16,
@@ -7275,7 +7805,7 @@
    "saves": 22,
    "shares": 3,
    "views": 5119,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -7396,6 +7926,16 @@
      "saves": 22,
      "shares": 3,
      "interactions": 154
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 5119,
+     "reach": 2623,
+     "likes": 126,
+     "comments": 0,
+     "saves": 22,
+     "shares": 3,
+     "interactions": 154
     }
    }
   },
@@ -7412,7 +7952,7 @@
    "saves": 14,
    "shares": 2,
    "views": 2134,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -7533,6 +8073,16 @@
      "saves": 14,
      "shares": 2,
      "interactions": 56
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 2134,
+     "reach": 1006,
+     "likes": 37,
+     "comments": 1,
+     "saves": 14,
+     "shares": 2,
+     "interactions": 56
     }
    }
   },
@@ -7549,7 +8099,7 @@
    "saves": 6,
    "shares": 6,
    "views": 2791,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -7663,6 +8213,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 2791,
+     "reach": 1422,
+     "likes": 16,
+     "comments": 0,
+     "saves": 6,
+     "shares": 6,
+     "interactions": 29
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 2791,
      "reach": 1422,
      "likes": 16,
@@ -7686,7 +8246,7 @@
    "saves": 5,
    "shares": 0,
    "views": 1990,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -7800,6 +8360,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 1990,
+     "reach": 1061,
+     "likes": 19,
+     "comments": 0,
+     "saves": 5,
+     "shares": 0,
+     "interactions": 25
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 1990,
      "reach": 1061,
      "likes": 19,
@@ -7823,7 +8393,7 @@
    "saves": 5,
    "shares": 1,
    "views": 1780,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -7937,6 +8507,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 1780,
+     "reach": 890,
+     "likes": 5,
+     "comments": 0,
+     "saves": 5,
+     "shares": 1,
+     "interactions": 12
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 1780,
      "reach": 890,
      "likes": 5,
@@ -7959,8 +8539,8 @@
    "reach": 1554,
    "saves": 5,
    "shares": 20,
-   "views": 3300,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 3301,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -8075,6 +8655,16 @@
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
      "views": 3300,
+     "reach": 1554,
+     "likes": 18,
+     "comments": 1,
+     "saves": 5,
+     "shares": 20,
+     "interactions": 44
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 3301,
      "reach": 1554,
      "likes": 18,
      "comments": 1,
@@ -8097,7 +8687,7 @@
    "saves": 2,
    "shares": 0,
    "views": 3069,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -8211,6 +8801,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 3069,
+     "reach": 1374,
+     "likes": 26,
+     "comments": 3,
+     "saves": 2,
+     "shares": 0,
+     "interactions": 32
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 3069,
      "reach": 1374,
      "likes": 26,
@@ -8234,7 +8834,7 @@
    "saves": 10,
    "shares": 7,
    "views": 2786,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -8348,6 +8948,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 2786,
+     "reach": 1254,
+     "likes": 32,
+     "comments": 1,
+     "saves": 10,
+     "shares": 7,
+     "interactions": 52
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 2786,
      "reach": 1254,
      "likes": 32,
@@ -8370,8 +8980,8 @@
    "reach": 918,
    "saves": 1,
    "shares": 0,
-   "views": 1810,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 1811,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -8486,6 +9096,16 @@
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
      "views": 1810,
+     "reach": 918,
+     "likes": 10,
+     "comments": 0,
+     "saves": 1,
+     "shares": 0,
+     "interactions": 11
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1811,
      "reach": 918,
      "likes": 10,
      "comments": 0,
@@ -8508,7 +9128,7 @@
    "saves": 5,
    "shares": 0,
    "views": 1989,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -8622,6 +9242,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 1989,
+     "reach": 870,
+     "likes": 17,
+     "comments": 0,
+     "saves": 5,
+     "shares": 0,
+     "interactions": 22
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 1989,
      "reach": 870,
      "likes": 17,
@@ -8645,7 +9275,7 @@
    "saves": 5,
    "shares": 0,
    "views": 1294,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -8766,6 +9396,16 @@
      "saves": 5,
      "shares": 0,
      "interactions": 13
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1294,
+     "reach": 664,
+     "likes": 7,
+     "comments": 0,
+     "saves": 5,
+     "shares": 0,
+     "interactions": 13
     }
    }
   },
@@ -8782,7 +9422,7 @@
    "saves": 6,
    "shares": 6,
    "views": 2984,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -8896,6 +9536,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 2984,
+     "reach": 1432,
+     "likes": 9,
+     "comments": 0,
+     "saves": 6,
+     "shares": 6,
+     "interactions": 21
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 2984,
      "reach": 1432,
      "likes": 9,
@@ -8919,7 +9569,7 @@
    "saves": 5,
    "shares": 1,
    "views": 4833,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -9040,6 +9690,16 @@
      "saves": 5,
      "shares": 1,
      "interactions": 21
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 4833,
+     "reach": 2411,
+     "likes": 15,
+     "comments": 0,
+     "saves": 5,
+     "shares": 1,
+     "interactions": 21
     }
    }
   },
@@ -9056,7 +9716,7 @@
    "saves": 4,
    "shares": 2,
    "views": 860,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -9177,6 +9837,16 @@
      "saves": 4,
      "shares": 2,
      "interactions": 14
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 860,
+     "reach": 493,
+     "likes": 8,
+     "comments": 0,
+     "saves": 4,
+     "shares": 2,
+     "interactions": 14
     }
    }
   },
@@ -9193,7 +9863,7 @@
    "saves": 7,
    "shares": 13,
    "views": 3980,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -9314,6 +9984,16 @@
      "saves": 7,
      "shares": 13,
      "interactions": 39
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 3980,
+     "reach": 2027,
+     "likes": 18,
+     "comments": 0,
+     "saves": 7,
+     "shares": 13,
+     "interactions": 39
     }
    }
   },
@@ -9330,7 +10010,7 @@
    "saves": 26,
    "shares": 13,
    "views": 4438,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -9451,6 +10131,16 @@
      "saves": 26,
      "shares": 13,
      "interactions": 84
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 4438,
+     "reach": 2225,
+     "likes": 45,
+     "comments": 0,
+     "saves": 26,
+     "shares": 13,
+     "interactions": 84
     }
    }
   },
@@ -9467,7 +10157,7 @@
    "saves": 2,
    "shares": 0,
    "views": 1260,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -9581,6 +10271,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 1260,
+     "reach": 573,
+     "likes": 8,
+     "comments": 0,
+     "saves": 2,
+     "shares": 0,
+     "interactions": 11
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 1260,
      "reach": 573,
      "likes": 8,
@@ -9604,7 +10304,7 @@
    "saves": 7,
    "shares": 7,
    "views": 3203,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -9718,6 +10418,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 3203,
+     "reach": 1652,
+     "likes": 13,
+     "comments": 0,
+     "saves": 7,
+     "shares": 7,
+     "interactions": 27
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 3203,
      "reach": 1652,
      "likes": 13,
@@ -9741,7 +10451,7 @@
    "saves": 5,
    "shares": 4,
    "views": 2945,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -9855,6 +10565,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 2945,
+     "reach": 1454,
+     "likes": 14,
+     "comments": 0,
+     "saves": 5,
+     "shares": 4,
+     "interactions": 23
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 2945,
      "reach": 1454,
      "likes": 14,
@@ -9878,7 +10598,7 @@
    "saves": 8,
    "shares": 3,
    "views": 1858,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -9992,6 +10712,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 1858,
+     "reach": 861,
+     "likes": 21,
+     "comments": 0,
+     "saves": 8,
+     "shares": 3,
+     "interactions": 32
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 1858,
      "reach": 861,
      "likes": 21,
@@ -10014,8 +10744,8 @@
    "reach": 2155,
    "saves": 23,
    "shares": 5,
-   "views": 4785,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 4788,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -10136,6 +10866,16 @@
      "saves": 23,
      "shares": 5,
      "interactions": 95
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 4788,
+     "reach": 2155,
+     "likes": 63,
+     "comments": 0,
+     "saves": 23,
+     "shares": 5,
+     "interactions": 95
     }
    }
   },
@@ -10152,7 +10892,7 @@
    "saves": 3,
    "shares": 2,
    "views": 1852,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -10266,6 +11006,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 1852,
+     "reach": 939,
+     "likes": 14,
+     "comments": 0,
+     "saves": 3,
+     "shares": 2,
+     "interactions": 19
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 1852,
      "reach": 939,
      "likes": 14,
@@ -10289,7 +11039,7 @@
    "saves": 4,
    "shares": 1,
    "views": 1470,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -10410,6 +11160,16 @@
      "saves": 4,
      "shares": 1,
      "interactions": 16
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1470,
+     "reach": 721,
+     "likes": 10,
+     "comments": 0,
+     "saves": 4,
+     "shares": 1,
+     "interactions": 16
     }
    }
   },
@@ -10426,7 +11186,7 @@
    "saves": 8,
    "shares": 2,
    "views": 2520,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -10547,6 +11307,16 @@
      "saves": 8,
      "shares": 2,
      "interactions": 30
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 2520,
+     "reach": 1262,
+     "likes": 20,
+     "comments": 0,
+     "saves": 8,
+     "shares": 2,
+     "interactions": 30
     }
    }
   },
@@ -10563,7 +11333,7 @@
    "saves": 3,
    "shares": 0,
    "views": 1760,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -10684,6 +11454,16 @@
      "saves": 3,
      "shares": 0,
      "interactions": 12
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1760,
+     "reach": 873,
+     "likes": 9,
+     "comments": 0,
+     "saves": 3,
+     "shares": 0,
+     "interactions": 12
     }
    }
   },
@@ -10696,11 +11476,11 @@
    "permalink": "https://www.instagram.com/p/DdSlnMsjPaN/",
    "likes": 32,
    "comments": 0,
-   "reach": 1892,
+   "reach": 1895,
    "saves": 39,
    "shares": 23,
    "views": 3752,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -10821,6 +11601,16 @@
      "saves": 39,
      "shares": 23,
      "interactions": 94
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 3752,
+     "reach": 1895,
+     "likes": 32,
+     "comments": 0,
+     "saves": 39,
+     "shares": 23,
+     "interactions": 94
     }
    }
   },
@@ -10837,7 +11627,7 @@
    "saves": 12,
    "shares": 9,
    "views": 3681,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -10958,6 +11748,16 @@
      "saves": 12,
      "shares": 9,
      "interactions": 69
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 3681,
+     "reach": 1444,
+     "likes": 44,
+     "comments": 2,
+     "saves": 12,
+     "shares": 9,
+     "interactions": 69
     }
    }
   },
@@ -10974,7 +11774,7 @@
    "saves": 33,
    "shares": 16,
    "views": 8974,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -11095,6 +11895,16 @@
      "saves": 33,
      "shares": 16,
      "interactions": 174
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 8974,
+     "reach": 4165,
+     "likes": 119,
+     "comments": 2,
+     "saves": 33,
+     "shares": 16,
+     "interactions": 174
     }
    }
   },
@@ -11111,7 +11921,7 @@
    "saves": 7,
    "shares": 6,
    "views": 2199,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -11232,6 +12042,16 @@
      "saves": 7,
      "shares": 6,
      "interactions": 25
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 2199,
+     "reach": 1575,
+     "likes": 12,
+     "comments": 0,
+     "saves": 7,
+     "shares": 6,
+     "interactions": 25
     }
    }
   },
@@ -11248,7 +12068,7 @@
    "saves": 6,
    "shares": 1,
    "views": 1926,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -11362,6 +12182,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 1926,
+     "reach": 937,
+     "likes": 15,
+     "comments": 0,
+     "saves": 6,
+     "shares": 1,
+     "interactions": 22
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 1926,
      "reach": 937,
      "likes": 15,
@@ -11385,7 +12215,7 @@
    "saves": 3,
    "shares": 0,
    "views": 2533,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -11499,6 +12329,16 @@
     },
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
+     "views": 2533,
+     "reach": 1205,
+     "likes": 30,
+     "comments": 0,
+     "saves": 3,
+     "shares": 0,
+     "interactions": 33
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
      "views": 2533,
      "reach": 1205,
      "likes": 30,
@@ -11522,7 +12362,7 @@
    "saves": 7,
    "shares": 1,
    "views": 1821,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -11643,6 +12483,16 @@
      "saves": 7,
      "shares": 1,
      "interactions": 18
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1821,
+     "reach": 810,
+     "likes": 10,
+     "comments": 0,
+     "saves": 7,
+     "shares": 1,
+     "interactions": 18
     }
    }
   },
@@ -11658,8 +12508,8 @@
    "reach": 2161,
    "saves": 20,
    "shares": 5,
-   "views": 3742,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 3745,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -11780,6 +12630,16 @@
      "saves": 20,
      "shares": 5,
      "interactions": 66
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 3745,
+     "reach": 2161,
+     "likes": 41,
+     "comments": 0,
+     "saves": 20,
+     "shares": 5,
+     "interactions": 66
     }
    }
   },
@@ -11794,9 +12654,9 @@
    "comments": 1,
    "reach": 5356,
    "saves": 58,
-   "shares": 80,
+   "shares": 81,
    "views": 9808,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -11917,6 +12777,16 @@
      "saves": 58,
      "shares": 80,
      "interactions": 333
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 9808,
+     "reach": 5356,
+     "likes": 193,
+     "comments": 1,
+     "saves": 58,
+     "shares": 81,
+     "interactions": 334
     }
    }
   },
@@ -12814,11 +13684,11 @@
    "permalink": "https://www.instagram.com/p/DgPoZf0Gp2N/",
    "likes": 16,
    "comments": 2,
-   "reach": 872,
+   "reach": 873,
    "saves": 7,
    "shares": 1,
-   "views": 2104,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 2108,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -12939,6 +13809,16 @@
      "saves": 7,
      "shares": 1,
      "interactions": 26
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 2108,
+     "reach": 873,
+     "likes": 16,
+     "comments": 2,
+     "saves": 7,
+     "shares": 1,
+     "interactions": 26
     }
    }
   },
@@ -12951,11 +13831,11 @@
    "permalink": "https://www.instagram.com/p/DgMGTvFGtOh/",
    "likes": 131,
    "comments": 5,
-   "reach": 1526,
+   "reach": 1533,
    "saves": 5,
    "shares": 5,
-   "views": 3952,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 3962,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-11-30": {
      "at": "2026-11-30T00:35:07.128Z",
@@ -13076,6 +13956,16 @@
      "saves": 5,
      "shares": 5,
      "interactions": 151
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 3962,
+     "reach": 1533,
+     "likes": 131,
+     "comments": 5,
+     "saves": 5,
+     "shares": 5,
+     "interactions": 151
     }
    }
   },
@@ -13091,8 +13981,8 @@
    "reach": 1440,
    "saves": 5,
    "shares": 3,
-   "views": 2670,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 2674,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-12-01": {
      "at": "2026-12-01T00:32:50.727Z",
@@ -13203,6 +14093,16 @@
      "saves": 5,
      "shares": 3,
      "interactions": 33
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 2674,
+     "reach": 1440,
+     "likes": 25,
+     "comments": 0,
+     "saves": 5,
+     "shares": 3,
+     "interactions": 33
     }
    }
   },
@@ -13215,11 +14115,11 @@
    "permalink": "https://www.instagram.com/p/Dgb98x0nAA_/",
    "likes": 36,
    "comments": 2,
-   "reach": 2803,
+   "reach": 2815,
    "saves": 16,
    "shares": 4,
-   "views": 5244,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 5256,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-12-03": {
      "at": "2026-12-03T00:33:19.392Z",
@@ -13310,6 +14210,16 @@
      "saves": 16,
      "shares": 4,
      "interactions": 61
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 5256,
+     "reach": 2815,
+     "likes": 36,
+     "comments": 2,
+     "saves": 16,
+     "shares": 4,
+     "interactions": 61
     }
    }
   },
@@ -13322,11 +14232,11 @@
    "permalink": "https://www.instagram.com/p/DgewejMh_rd/",
    "likes": 24,
    "comments": 1,
-   "reach": 1735,
+   "reach": 1744,
    "saves": 13,
    "shares": 36,
-   "views": 4160,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 4178,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-12-04": {
      "at": "2026-12-04T00:32:26.547Z",
@@ -13402,6 +14312,16 @@
      "at": "2026-12-16T00:41:39.211Z",
      "views": 4160,
      "reach": 1735,
+     "likes": 24,
+     "comments": 1,
+     "saves": 13,
+     "shares": 36,
+     "interactions": 74
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 4178,
+     "reach": 1744,
      "likes": 24,
      "comments": 1,
      "saves": 13,
@@ -13516,11 +14436,11 @@
    "permalink": "https://www.instagram.com/p/DghAODZGis7/",
    "likes": 74,
    "comments": 0,
-   "reach": 1910,
+   "reach": 1915,
    "saves": 16,
    "shares": 5,
-   "views": 4059,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 4067,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-12-04": {
      "at": "2026-12-04T08:42:25.739Z",
@@ -13601,6 +14521,16 @@
      "saves": 16,
      "shares": 5,
      "interactions": 97
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 4067,
+     "reach": 1915,
+     "likes": 74,
+     "comments": 0,
+     "saves": 16,
+     "shares": 5,
+     "interactions": 97
     }
    }
   },
@@ -13613,11 +14543,11 @@
    "permalink": "https://www.instagram.com/p/DghVTAzI8fE/",
    "likes": 31,
    "comments": 0,
-   "reach": 1112,
+   "reach": 1117,
    "saves": 8,
    "shares": 2,
-   "views": 2545,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 2555,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-12-07": {
      "at": "2026-12-07T00:31:42.526Z",
@@ -13688,6 +14618,16 @@
      "saves": 8,
      "shares": 2,
      "interactions": 42
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 2555,
+     "reach": 1117,
+     "likes": 31,
+     "comments": 0,
+     "saves": 8,
+     "shares": 2,
+     "interactions": 42
     }
    }
   },
@@ -13700,11 +14640,11 @@
    "permalink": "https://www.instagram.com/p/DgovSnuPOL_/",
    "likes": 19,
    "comments": 0,
-   "reach": 678,
+   "reach": 685,
    "saves": 5,
    "shares": 2,
-   "views": 1571,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 1583,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-12-08": {
      "at": "2026-12-08T00:32:22.463Z",
@@ -13765,6 +14705,16 @@
      "saves": 5,
      "shares": 2,
      "interactions": 26
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1583,
+     "reach": 685,
+     "likes": 19,
+     "comments": 0,
+     "saves": 5,
+     "shares": 2,
+     "interactions": 26
     }
    }
   },
@@ -13777,11 +14727,11 @@
    "permalink": "https://www.instagram.com/p/Dgt_hJVMz10/",
    "likes": 12,
    "comments": 1,
-   "reach": 917,
+   "reach": 931,
    "saves": 10,
    "shares": 15,
-   "views": 2063,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 2090,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-12-10": {
      "at": "2026-12-10T00:31:59.403Z",
@@ -13822,6 +14772,16 @@
      "saves": 10,
      "shares": 15,
      "interactions": 38
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 2090,
+     "reach": 931,
+     "likes": 12,
+     "comments": 1,
+     "saves": 10,
+     "shares": 15,
+     "interactions": 38
     }
    }
   },
@@ -13834,11 +14794,11 @@
    "permalink": "https://www.instagram.com/p/DgwD1KQvhO3/",
    "likes": 11,
    "comments": 2,
-   "reach": 696,
+   "reach": 713,
    "saves": 4,
    "shares": 0,
-   "views": 1317,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 1353,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-12-11": {
      "at": "2026-12-11T00:32:34.127Z",
@@ -13869,6 +14829,16 @@
      "saves": 4,
      "shares": 0,
      "interactions": 17
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 1353,
+     "reach": 713,
+     "likes": 11,
+     "comments": 2,
+     "saves": 4,
+     "shares": 0,
+     "interactions": 17
     }
    }
   },
@@ -13879,13 +14849,13 @@
    "type": "캐러셀",
    "title": "✉️ 인터뷰｜대학내일ES 김영훈 회장｜스스로 일하는 조직을 만드는 법, 대학내일ES 27년의 자기동력",
    "permalink": "https://www.instagram.com/p/Dg63fU9hAw3/",
-   "likes": 42,
+   "likes": 49,
    "comments": 1,
-   "reach": 1326,
-   "saves": 9,
+   "reach": 1497,
+   "saves": 11,
    "shares": 2,
-   "views": 2538,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 2914,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-12-15": {
      "at": "2026-12-15T00:31:33.938Z",
@@ -13906,6 +14876,16 @@
      "saves": 9,
      "shares": 2,
      "interactions": 57
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 2914,
+     "reach": 1497,
+     "likes": 49,
+     "comments": 1,
+     "saves": 11,
+     "shares": 2,
+     "interactions": 66
     }
    }
   },
@@ -13918,11 +14898,11 @@
    "permalink": "https://www.instagram.com/p/Dg83v7_viN2/",
    "likes": 14,
    "comments": 0,
-   "reach": 327,
-   "saves": 5,
+   "reach": 355,
+   "saves": 6,
    "shares": 1,
-   "views": 607,
-   "updatedAt": "2026-12-16T00:41:39.211Z",
+   "views": 689,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
    "history": {
     "2026-12-16": {
      "at": "2026-12-16T00:41:39.211Z",
@@ -13933,6 +14913,43 @@
      "saves": 5,
      "shares": 1,
      "interactions": 22
+    },
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 689,
+     "reach": 355,
+     "likes": 14,
+     "comments": 0,
+     "saves": 6,
+     "shares": 1,
+     "interactions": 23
+    }
+   }
+  },
+  "17982114438158040": {
+   "id": "17982114438158040",
+   "date": "2026-12-16",
+   "postedAt": "2026-12-16T07:00:07+0000",
+   "type": "캐러셀",
+   "title": "✉️290호 | B2B 기업에 브랜딩이 필요한 3가지 순간",
+   "permalink": "https://www.instagram.com/p/DhABE_9M8T5/",
+   "likes": 13,
+   "comments": 0,
+   "reach": 323,
+   "saves": 3,
+   "shares": 1,
+   "views": 754,
+   "updatedAt": "2026-12-17T00:41:19.875Z",
+   "history": {
+    "2026-12-17": {
+     "at": "2026-12-17T00:41:19.875Z",
+     "views": 754,
+     "reach": 323,
+     "likes": 13,
+     "comments": 0,
+     "saves": 3,
+     "shares": 1,
+     "interactions": 17
     }
    }
   }
