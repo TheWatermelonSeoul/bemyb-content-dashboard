@@ -777,15 +777,25 @@
   "accounts_engaged": 38,
   "total_interactions": 47,
   "views": 1638,
-  "follower_count": 0
+  "follower_count": 3
  },
  "2026-12-16": {
   "date": "2026-12-16",
-  "reach": 426,
-  "profile_views": 13,
-  "website_clicks": 2,
-  "accounts_engaged": 21,
-  "total_interactions": 24,
-  "views": 943
+  "reach": 711,
+  "profile_views": 25,
+  "website_clicks": 4,
+  "accounts_engaged": 34,
+  "total_interactions": 45,
+  "views": 1747,
+  "follower_count": 0
+ },
+ "2026-12-17": {
+  "date": "2026-12-17",
+  "reach": 1148,
+  "profile_views": 26,
+  "website_clicks": 0,
+  "accounts_engaged": 46,
+  "total_interactions": 57,
+  "views": 2877
  }
 }
